@@ -29,9 +29,11 @@
     archive: {
       name: string;
       entries: ArchiveEntry[];
-      previewPath: string;
+      selectedEntry: ArchiveEntry | null;
       previewText: string | null;
       onSelect: (entry: ArchiveEntry) => void;
+      onDownload: (entry: ArchiveEntry) => void;
+      onSaveAll: () => void;
       onUnpackPreview: () => void;
       onClose: () => void;
     } | null;
@@ -77,9 +79,11 @@
       <ArchiveView
         name={archive.name}
         entries={archive.entries}
-        previewPath={archive.previewPath}
+        selectedEntry={archive.selectedEntry}
         previewText={archive.previewText}
         onSelect={archive.onSelect}
+        onDownload={archive.onDownload}
+        onSaveAll={archive.onSaveAll}
         onUnpackPreview={archive.onUnpackPreview}
         onCopy={onCopy}
         onClose={archive.onClose}

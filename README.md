@@ -98,6 +98,12 @@ Archives are bounded during decompression, not by declared sizes:
 Constants live in `src/lib/archive/limits.ts`; the streaming caps in
 `src/lib/archive/inflate.ts`.
 
+The archive peeker can download a selected entry, or save every entry as real files and
+folders via the browser's directory picker (Chrome/Edge). Browsers without that API get
+the files downloaded one by one instead. Everything runs locally in the tab, and entry
+names are stripped of traversal and drive prefixes before they touch the disk. See
+`src/lib/archive/download.ts`.
+
 ## Entitlements
 
 - Single AppSumo tier, `pro`. The free/Pro feature list is the `FEATURES` table in

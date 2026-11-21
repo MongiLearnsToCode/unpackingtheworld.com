@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
   import type { ArchiveEntry } from "./lib/archive/detect.ts";
+  import { canSaveFolder, downloadEntry, downloadFiles, saveUnpackedFolder } from "./lib/archive/download.ts";
   import { openArchive, previewEntry } from "./lib/archive/session.ts";
   import InputPane from "./lib/components/InputPane.svelte";
   import ResultPane from "./lib/components/ResultPane.svelte";
@@ -40,7 +41,7 @@
   let route = $state(isBrowser ? location.hash : "");
   let archiveEntries = $state<ArchiveEntry[] | null>(null);
   let archiveName = $state("");
-  let previewPath = $state("");
+  let selectedEntry = $state<ArchiveEntry | null>(null);
   let previewText = $state<string | null>(null);
   let historyEnabled = $state(false);
   let historyItems = $state<string[]>([]);
@@ -122,6 +123,7 @@
     override = null;
     chainDepth = 0;
     archiveEntries = null;
+    selectedEntry = null;
     previewText = null;
     addHistory(v);
     historyItems = getHistory();
@@ -185,8 +187,8 @@
       const { name, entries } = await openArchive(file);
       archiveEntries = entries;
       archiveName = name;
+      selectedEntry = null;
       previewText = null;
-      previewPath = "";
       input = "";
       override = null;
       say(`${entries.length} entries listed locally`);
@@ -196,11 +198,42 @@
   }
 
   async function selectEntry(entry: ArchiveEntry) {
+    selectedEntry = entry;
     try {
-      previewPath = entry.path;
       previewText = await previewEntry(entry);
     } catch (error) {
+      previewText = null;
       say(error instanceof Error ? error.message : "Could not preview that entry");
+    }
+  }
+
+  async function downloadOne(entry: ArchiveEntry) {
+    say(`Downloading ${entry.path.split("/").pop()}`);
+    try {
+      await downloadEntry(entry);
+    } catch (error) {
+      say(error instanceof Error ? error.message : "Could not download that file");
+    }
+  }
+
+  async function saveEverything() {
+    if (!archiveEntries) return;
+    if (canSaveFolder()) {
+      try {
+        const count = await saveUnpackedFolder(archiveEntries);
+        if (count !== null) say(`Saved ${count} files`);
+      } catch (error) {
+        if (error instanceof DOMException && error.name === "AbortError") return;
+        say(error instanceof Error ? error.message : "Could not save the unpacked folder");
+      }
+      return;
+    }
+    say("Downloading files");
+    try {
+      const count = await downloadFiles(archiveEntries);
+      say(`Downloaded ${count} files`);
+    } catch (error) {
+      say(error instanceof Error ? error.message : "Could not download the files");
     }
   }
 
@@ -275,12 +308,15 @@
               ? {
                   name: archiveName,
                   entries: archiveEntries,
-                  previewPath,
+                  selectedEntry,
                   previewText,
                   onSelect: selectEntry,
+                  onDownload: downloadOne,
+                  onSaveAll: saveEverything,
                   onUnpackPreview: unpackPreview,
                   onClose: () => {
                     archiveEntries = null;
+                    selectedEntry = null;
                     previewText = null;
                   },
                 }
