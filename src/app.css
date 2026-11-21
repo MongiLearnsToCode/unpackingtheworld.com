@@ -233,6 +233,8 @@ kbd { font: 12px var(--font-mono); padding: 1px 6px; border: 1px solid var(--bor
 
 .pane { display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
 .pane-head { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--border); min-height: 46px; }
+.result-pane .pane-head { flex-wrap: wrap; row-gap: 6px; }
+.result-pane .pane-head [data-slot="segmented-control"] { min-width: 0; max-width: 100%; overflow-x: auto; }
 .actions { display: flex; gap: 6px; margin-inline-start: auto; }
 
 textarea {
