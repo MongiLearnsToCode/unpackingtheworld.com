@@ -209,9 +209,9 @@ export function unpackCertificate(input: string, now = Date.now()): Unpacked | n
     } else if (cert.notBefore.getTime() > now) {
       flags.push({ severity: "warn", text: `Not valid yet (starts ${relativeTime(cert.notBefore.getTime() / 1000, now)})` });
     } else {
-      flags.push({ severity: "good", text: `Valid, expires ${relativeTime(cert.notAfter.getTime() / 1000, now)}` });
+      flags.push({ severity: "good", text: `Within date range; expires ${relativeTime(cert.notAfter.getTime() / 1000, now)} (trust not verified)` });
     }
-    if (cert.subject === cert.issuer) flags.push({ severity: "info", text: "Self-signed certificate" });
+    if (cert.subject === cert.issuer) flags.push({ severity: "info", text: "Subject matches issuer (signature not verified)" });
     if (cert.signatureAlgorithm.includes("SHA-1")) flags.push({ severity: "warn", text: "Weak signature algorithm (SHA-1)" });
     if (cert.keyAlgorithm === "RSA" && cert.keySize !== undefined && cert.keySize < 2048) {
       flags.push({ severity: "warn", text: `Weak public key: RSA ${cert.keySize} bits` });
@@ -228,7 +228,7 @@ export function unpackCertificate(input: string, now = Date.now()): Unpacked | n
     ];
     if (cert.sans.length) fields.push({ label: "names (SAN)", value: cert.sans.join(", ") });
 
-    const headline = flags.find((f) => /^(Expired|Valid|Not valid)/.test(f.text))?.text;
+    const headline = flags.find((f) => /^(Expired|Within|Not valid)/.test(f.text))?.text;
     return { id: "x509", label: "Certificate", headline, flags, fields, sections: [] };
 }
 

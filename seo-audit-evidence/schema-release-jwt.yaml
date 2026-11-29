@@ -1,0 +1,150 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - link "Schema.org" [ref=e7] [cursor=pointer]:
+      - /url: https://schema.org/
+    - list [ref=e10]:
+      - listitem [ref=e11]:
+        - link "Documentation" [ref=e12] [cursor=pointer]:
+          - /url: https://schema.org/docs/documents.html
+      - listitem [ref=e13]:
+        - link "Schemas" [ref=e14] [cursor=pointer]:
+          - /url: https://schema.org/docs/schemas.html
+      - listitem [ref=e15]:
+        - link "Validate" [ref=e16] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e17]:
+        - link "About" [ref=e18] [cursor=pointer]:
+          - /url: https://schema.org/docs/about.html
+    - textbox "search" [ref=e103]
+  - generic [ref=e21]:
+    - generic [ref=e22]: public
+    - generic [ref=e23]: https://unpackingtheworld.com/tools/jwt-decoder
+    - generic [ref=e24]:
+      - button "Run new test" [ref=e25] [cursor=pointer]
+      - button "language_japanese_kana" [ref=e27] [cursor=pointer]
+      - button "info" [ref=e30] [cursor=pointer]
+  - generic [ref=e32]:
+    - generic [ref=e106]:
+      - textbox [ref=e107]
+      - generic [ref=e110]:
+        - generic [ref=e111]:
+          - generic [ref=e112]: "1"
+          - text: <!doctype html>
+        - generic [ref=e113]:
+          - generic [ref=e114]: "2"
+          - text: <html lang="en" data-theme="dark">
+        - generic [ref=e115]:
+          - generic [ref=e116]: "3"
+          - text: <head>
+        - generic [ref=e117]:
+          - generic [ref=e118]: "4"
+          - text: <meta charset="UTF-8" />
+        - generic [ref=e119]:
+          - generic [ref=e120]: "5"
+          - text: <meta name="viewport" content="width=device-width, initial-scale=1" />
+        - generic [ref=e121]:
+          - generic [ref=e122]: "6"
+          - text: <script src="/theme.js"></script>
+        - generic [ref=e123]:
+          - generic [ref=e124]: "7"
+          - text: <title>Private JWT decoder — read claims locally | unpacking_the_world</title>
+        - generic [ref=e125]:
+          - generic [ref=e126]: "8"
+          - text: <meta name="description" content="Decode a JWT header and payload locally in your browser. Inspect claims and expiry without uploading the token. Signatures are not verified." />
+        - generic [ref=e127]:
+          - generic [ref=e128]: "9"
+          - text: <meta name="robots" content="index, follow" />
+        - generic [ref=e129]:
+          - generic [ref=e130]: "10"
+          - text: <meta name="theme-color" content="#0a0a0b" />
+        - generic [ref=e131]:
+          - generic [ref=e132]: "11"
+          - text: <link rel="canonical" href="https://unpackingtheworld.com/tools/jwt-decoder" />
+        - generic [ref=e133]:
+          - generic [ref=e134]: "12"
+          - text: <meta property="og:type" content="website" />
+        - generic [ref=e135]:
+          - generic [ref=e136]: "13"
+          - text: <meta property="og:site_name" content="unpacking_the_world" />
+        - generic [ref=e137]:
+          - generic [ref=e138]: "14"
+          - text: <meta property="og:title" content="Private JWT decoder — read claims locally | unpacking_the_world" />
+        - generic [ref=e139]:
+          - generic [ref=e140]: "15"
+          - text: <meta property="og:description" content="Decode a JWT header and payload locally in your browser. Inspect claims and expiry without uploading the token. Signatures are not verified." />
+        - generic [ref=e141]:
+          - generic [ref=e142]: "16"
+          - text: <meta property="og:url" content="https://unpackingtheworld.com/tools/jwt-decoder" />
+        - generic [ref=e143]:
+          - generic [ref=e144]: "17"
+          - text: <meta property="og:image" content="https://unpackingtheworld.com/og-image.png?v=bd7d9f52d7ce" />
+        - generic [ref=e145]:
+          - generic [ref=e146]: "18"
+          - text: <meta property="og:image:width" content="1200" />
+        - generic [ref=e147]:
+          - generic [ref=e148]: "19"
+          - text: <meta property="og:image:height" content="630" />
+        - generic [ref=e149]:
+          - generic [ref=e150]: "20"
+          - text: <meta property="og:image:alt" content="unpacking_the_world — Decode anything. Upload nothing." />
+        - generic [ref=e151]:
+          - generic [ref=e152]: "21"
+          - text: <meta name="twitter:card" content="summary_large_image" />
+        - generic [ref=e153]:
+          - generic [ref=e154]: "22"
+          - text: <meta name="twitter:title" content="Private JWT decoder — read claims locally | unpacking_the_world" />
+        - generic [ref=e155]:
+          - generic [ref=e156]: "23"
+          - text: <meta name="twitter:description" content="Decode a JWT header and payload locally in your browser. Inspect claims and expiry without uploading the token. Signatures are not verified." />
+        - generic [ref=e157]:
+          - generic [ref=e158]: "24"
+          - text: <meta name="twitter:image" content="https://unpackingtheworld.com/og-image.png?v=bd7d9f52d7ce" />
+        - generic [ref=e159]:
+          - generic [ref=e160]: "25"
+          - text: <link rel="manifest" href="/manifest.webmanifest" />
+        - generic [ref=e161]:
+          - generic [ref=e162]: "26"
+          - text: <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+        - generic [ref=e163]:
+          - generic [ref=e164]: "27"
+          - text: <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        - generic [ref=e165]:
+          - generic [ref=e166]: "28"
+          - generic [ref=e167]: warning
+          - text: "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://unpackingtheworld.com/#organization\",\"name\":\"unpacking_the_world\",\"url\":\"https://unpackingtheworld.com/\",\"logo\":\"https://unpackingtheworld.com/icon-512.png\",\"sameAs\":[\"https://www.producthunt.com/products/unpacking_the_world\",\"https://appsumo.com/products/unpacking-the-world/\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"email\":\"support@unpackingtheworld.com\",\"contactType\":\"customer support\"}},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://unpackingtheworld.com/#software\",\"name\":\"unpacking_the_world\",\"alternateName\":\"Unpacking the World\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Any\",\"browserRequirements\":\"Modern browser with JavaScript enabled\",\"url\":\"https://unpackingtheworld.com/app\",\"description\":\"Decode JWTs, Base64 and timestamps, inspect keys and certificates, and peek inside archives. Browser-based developer tools that keep pasted input local.\",\"publisher\":{\"@id\":\"https://unpackingtheworld.com/#organization\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Free core tools\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"url\":\"https://unpackingtheworld.com/tools\"},{\"@type\":\"Offer\",\"name\":\"Pro Direct — one-time\",\"price\":\"59\",\"priceCurrency\":\"USD\",\"url\":\"https://unpackingtheworld.com/#pricing\",\"description\":\"For one person across their own browsers and devices. Applicable tax may be added.\"},{\"@type\":\"Offer\",\"name\":\"AppSumo Pro Lifetime — base price\",\"price\":\"49\",\"priceCurrency\":\"USD\",\"url\":\"https://appsumo.com/products/unpacking-the-world/\",\"description\":\"Separate purchase channel. Check AppSumo for current promotions and availability.\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://unpackingtheworld.com/#website\",\"name\":\"unpacking_the_world\",\"alternateName\":\"Unpacking the World\",\"url\":\"https://unpackingtheworld.com/\",\"publisher\":{\"@id\":\"https://unpackingtheworld.com/#organization\"}},{\"@type\":\"WebPage\",\"@id\":\"https://unpackingtheworld.com/tools/jwt-decoder#page\",\"url\":\"https://unpackingtheworld.com/tools/jwt-decoder\",\"name\":\"Private JWT decoder — read claims locally | unpacking_the_world\",\"description\":\"Decode a JWT header and payload locally in your browser. Inspect claims and expiry without uploading the token. Signatures are not verified.\",\"isPartOf\":{\"@id\":\"https://unpackingtheworld.com/#website\"},\"about\":{\"@id\":\"https://unpackingtheworld.com/#software\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://unpackingtheworld.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools\",\"item\":\"https://unpackingtheworld.com/tools\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"JWT decoder\",\"item\":\"https://unpackingtheworld.com/tools/jwt-decoder\"}]}]}</script>"
+        - generic [ref=e169]:
+          - generic [ref=e170]: "29"
+          - text: <script type="module" crossorigin src="/assets/index-kuucoNdp.js"></script>
+        - generic [ref=e171]:
+          - generic [ref=e172]: "30"
+          - text: <link rel="stylesheet" crossorigin href="/assets/index-BlFJmMWe.css">
+        - generic [ref=e173]:
+          - generic [ref=e174]: "31"
+          - text: </head>
+        - generic [ref=e175]:
+          - generic [ref=e176]: "32"
+          - text: <body>
+        - generic [ref=e177]:
+          - generic [ref=e178]: "33"
+          - text: "<div id=\"app\"><!--[--><div class=\"public-site\"><a class=\"skip-link\" href=\"#content\">Skip to content</a> <header class=\"landing-nav\"><a class=\"brand\" href=\"/\"><span aria-hidden=\"true\">📦</span> unpacking_the_world</a> <nav aria-label=\"Main navigation\"><a href=\"/tools\">Tools</a><a href=\"/security\">Privacy &amp; security</a><a href=\"/#pricing\">Pricing</a><a href=\"/#questions\">FAQ</a></nav> <a class=\"btn solid\" href=\"/app\">Open the tool</a></header> <main id=\"content\" class=\"public-content\"><nav class=\"breadcrumbs\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> <!--[0--><span aria-hidden=\"true\">/</span><a href=\"/tools\">Tools</a><!--]--> <span aria-hidden=\"true\">/</span><span aria-current=\"page\">JWT decoder</span></nav> <article><header class=\"public-intro\"><p class=\"public-eyebrow\">Tools · Free tool</p> <h1>JWT decoder</h1> <p class=\"lede\">A JWT decoder reads the JSON header and payload of a three-part token. unpacking_the_world does this locally in your browser and flags useful details. It does not verify the signature or decide whether a token should be trusted.</p> <!--[0--><a class=\"btn solid\" href=\"/app#format=jwt\">Open JWT decoder</a> <p class=\"micro muted\">No sign-up. Decoding stays on your device.</p><!--]--></header> <!--[--><section class=\"public-section\"><h2>How to decode a JWT</h2> <!--[--><!--]--> <!--[0--><ul><!--[--><li>Open the JWT decoder and paste a three-part token, or use the built-in JWT sample.</li><li>Read the Header and Payload sections; inspect issuer, subject and audience when present.</li><li>Check the expiry and not-before flags, then verify the token in the system that consumes it.</li><!--]--></ul><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--></section><section class=\"public-section\"><h2>Example: readable claims are not verified claims</h2> <!--[--><p>This synthetic payload illustrates the fields you may see. The tool displays their contents; it cannot establish who issued them. No production credential is needed to try the built-in sample.</p><!--]--> <!--[-1--><!--]--> <!--[0--><pre><code>{\"iss\":\"https://auth.example.com\",\"sub\":\"demo-user\",\"aud\":\"example-api\",\"exp\":1735689600}</code></pre><!--]--> <!--[0--><div class=\"table-scroll\" role=\"region\" aria-label=\"Example: readable claims are not verified claims reference table\"><table><thead><tr><!--[--><th scope=\"col\">Claim</th><th scope=\"col\">What it describes</th><!--]--></tr></thead><tbody><!--[--><tr><!--[--><td>iss</td><td>Issuer identified by the token</td><!--]--></tr><tr><!--[--><td>sub</td><td>Subject identified by the token</td><!--]--></tr><tr><!--[--><td>aud</td><td>Intended audience</td><!--]--></tr><tr><!--[--><td>exp</td><td>Expiration time as NumericDate seconds</td><!--]--></tr><!--]--></tbody></table></div><!--]--> <!--[-1--><!--]--></section><section class=\"public-section\"><h2>What is supported?</h2> <!--[--><p>The decoder accepts the compact three-part shape with Base64url JSON objects for header and payload. It displays standard and custom claims, identifies the declared algorithm, and interprets numeric exp, nbf and iat timestamps.</p><p>Encrypted five-part JWE tokens and signature verification are not supported. A changed payload can still decode, and a displayed algorithm is untrusted input. Expiry interpretation alone does not establish authorization.</p><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--></section><section class=\"public-section\"><h2>Does decoding upload my JWT?</h2> <!--[--><p>No. The decoder runs in the tab. Pasted input is not included in server requests. History is opt-in; a share link contains its input in the URL fragment and anyone with that link can read it.</p><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[0--><ul class=\"reference-links\"><!--[--><li><a href=\"/security\">How to check local processing</a></li><li><a href=\"https://www.rfc-editor.org/rfc/rfc7519\">JWT specification: RFC 7519</a></li><!--]--></ul><!--]--></section><!--]--> <p class=\"content-maintenance\">Content updated <time datetime=\"2026-11-29\">29 November 2026</time>. Maintained by <a href=\"/company\">Sandile Mongi Dlamini</a>. Product explanations describe the current implementation; they are not an independent security audit.</p> <!--[0--><aside class=\"public-related\" aria-label=\"Related pages\"><h2>Related pages</h2> <ul><!--[--><li><a href=\"/learn/jwt-decoding-vs-verification\">Decoding a JWT does not verify it</a></li><li><a href=\"/tools/base64-decoder\">Base64 decoder</a></li><li><a href=\"/security\">How local decoding works</a></li><!--]--></ul></aside><!--]--></article></main> <footer class=\"landing-footer\"><span>Decoding stays in your browser.</span> <nav aria-label=\"Footer\"><a href=\"/company\">Company</a> · <a href=\"/security\">Security</a> · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a> · <a href=\"/refunds\">Refunds</a></nav></footer></div><!--]--></div>"
+        - generic [ref=e179]:
+          - generic [ref=e180]: "34"
+          - text: </body>
+        - generic [ref=e181]:
+          - generic [ref=e182]: "35"
+          - text: </html>
+    - generic [ref=e188]:
+      - generic [ref=e189]:
+        - generic [ref=e190]: Detected
+        - generic [ref=e191]: 0 ERRORS1 WARNING2 ITEMS
+      - list [ref=e193]:
+        - listitem [ref=e194] [cursor=pointer]:
+          - generic [ref=e195]: WebPage
+          - generic [ref=e196]: 0 ERRORS1 WARNING1 ITEM
+        - listitem [ref=e197] [cursor=pointer]:
+          - generic [ref=e198]: BreadcrumbList
+          - generic [ref=e199]: 0 ERRORS0 WARNINGS1 ITEM
+  - button "play_arrow" [disabled] [ref=e96]
+  - generic: VALIDATE
+  - generic:
+    - button [aria-hidden]

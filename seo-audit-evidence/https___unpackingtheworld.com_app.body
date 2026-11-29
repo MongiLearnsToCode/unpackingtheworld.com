@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="/theme.js"></script>
+    <title>Decoder — unpacking_the_world</title>
+    <meta name="description" content="Paste a JWT, key, certificate or archive for instant, flagged results. Decoding stays in your browser. Nothing is uploaded." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <link rel="canonical" href="https://unpackingtheworld.com/app" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="unpacking_the_world" />
+    <meta property="og:title" content="Decoder — unpacking_the_world" />
+    <meta property="og:description" content="Paste a JWT, key, certificate or archive for instant, flagged results. Decoding stays in your browser. Nothing is uploaded." />
+    <meta property="og:url" content="https://unpackingtheworld.com/app" />
+    <meta property="og:image" content="https://unpackingtheworld.com/og-image.png?v=bd7d9f52d7ce" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="unpacking_the_world — Decode anything. Upload nothing." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Decoder — unpacking_the_world" />
+    <meta name="twitter:description" content="Paste a JWT, key, certificate or archive for instant, flagged results. Decoding stays in your browser. Nothing is uploaded." />
+    <meta name="twitter:image" content="https://unpackingtheworld.com/og-image.png?v=bd7d9f52d7ce" />
+
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    
+    <script type="module" crossorigin src="/assets/index-B087Pd66.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Csj4Wmml.css">
+  </head>
+  <body>
+    <div id="app"><article class="legal">
+  <h1>unpacking_the_world developer decoder</h1>
+  <p>unpacking_the_world is a browser-based developer tool for software developers, security engineers and DevOps teams worldwide.</p>
+  <p>Paste a JWT, PEM key, certificate, cron expression, header block, timestamp, UUID or archive and see a flagged, structured result instantly. Detection ranks the best format first and you can always force another one.</p>
+  <p>Decoding runs in this tab. Pasted text and dropped files are never uploaded, logged or analysed, and there is no analytics or third-party request.</p>
+  <p><a class="link" href="/">About unpacking_the_world</a></p>
+</article></div>
+  </body>
+</html>

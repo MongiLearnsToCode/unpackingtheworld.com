@@ -1,19 +1,13 @@
 import { render } from "svelte/server";
-import { LEGAL } from "./lib/legal.ts";
 import LandingPage from "./lib/components/LandingPage.svelte";
-
-/**
- * Build-time entry: returns the landing page as static HTML so crawlers and
- * AI fetchers see real content in the initial response.
- */
-export function renderLanding(): string {
-  return render(LandingPage).body;
-}
-
-/** FAQ pairs for FAQPage structured data, taken from the same source as the page. */
-export function faqPairs(): { question: string; answer: string }[] {
-  return LEGAL.faq.sections.map((section) => ({
-    question: section.title,
-    answer: section.paragraphs.join(" "),
-  }));
+import PublicPage from "./lib/components/PublicPage.svelte";
+import { PUBLIC_PAGES } from "./lib/public-content.ts";
+export { HOME_TITLE, HOME_DESCRIPTION, APP_TITLE, APP_DESCRIPTION, pageSchema, llmsText } from "./lib/site-seo.ts";
+export { SITE, PUBLIC_PATHS, publicAsset } from "./lib/public-routes.ts";
+export { PUBLIC_PAGES } from "./lib/public-content.ts";
+export function renderLanding(): string { return render(LandingPage).body; }
+export function renderPublic(path: string): string {
+  const page = PUBLIC_PAGES.find(page => page.path === path);
+  if (!page) throw new Error(`Unknown public page: ${path}`);
+  return render(PublicPage, { props: { page } }).body;
 }

@@ -1,0 +1,317 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - link "Skip to main content" [ref=f6e819] [cursor=pointer]:
+        - /url: "#content"
+      - button "Show Bing tools" [ref=f6e820] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e8]: 
+      - img "white bwt logo microsoft bing webmaster" [ref=f6e821]
+    - generic [ref=f6e53]:
+      - button "Copilot" [ref=f6e822] [cursor=pointer]
+      - button "Notifications" [ref=f6e823] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e60]: 
+      - button "Help" [ref=f6e824] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e63]: 
+      - button "Feedback" [ref=f6e825] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e66]: 
+      - button "Settings" [ref=f6e826] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e69]: 
+      - button "Profile" [ref=f6e827] [cursor=pointer]
+  - generic [ref=f6e76]:
+    - generic [ref=f6e78]:
+      - button "Select website" [ref=f6e828] [cursor=pointer]:
+        - generic [ref=f6e81]:
+          - generic [ref=f6e82]:
+            - generic [aria-hidden] [ref=f6e83]: 
+            - generic [ref=f6e84]: unpackingtheworld.com/
+          - generic [aria-hidden] [ref=f6e86]: 
+      - navigation "Main menu" [ref=f6e829]:
+        - tree [ref=f6e88]:
+          - treeitem "Home" [ref=f6e830] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1420]: 
+            - text: Home
+          - treeitem "Search Performance" [ref=f6e832] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1421]: 
+            - text: Search Performance
+          - treeitem "AI Performance BETA" [active] [ref=f6e834]:
+            - generic [aria-hidden] [ref=f6e1422]: 
+            - text: AI Performance
+            - generic [ref=f6e98]: BETA
+          - treeitem "URL Inspection" [ref=f6e836] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1423]: 
+            - text: URL Inspection
+          - treeitem "Site Explorer" [ref=f6e838] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1424]: 
+            - text: Site Explorer
+          - treeitem "Sitemaps" [ref=f6e840] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1425]: 
+            - text: Sitemaps
+          - treeitem "IndexNow" [ref=f6e842] [cursor=pointer]
+          - treeitem "Backlinks" [ref=f6e847] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1430]: 
+            - text: Backlinks
+          - treeitem "Keyword Research" [ref=f6e849] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1431]: 
+            - text: Keyword Research
+          - treeitem "Recommendations" [ref=f6e851] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1432]: 
+            - text: Recommendations
+          - treeitem "Site Scan" [ref=f6e853] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1433]: 
+            - text: Site Scan
+          - treeitem "Configuration" [ref=f6e855] [cursor=pointer]:
+            - generic [ref=f6e130]:
+              - text: Configuration
+              - generic [aria-hidden] [ref=f6e131]: 
+          - treeitem "Tools & Enhancements" [ref=f6e856] [cursor=pointer]:
+            - generic [ref=f6e136]:
+              - text: Tools & Enhancements
+              - generic [aria-hidden] [ref=f6e137]: 
+          - treeitem "Security & Privacy" [ref=f6e857] [cursor=pointer]:
+            - generic [ref=f6e142]:
+              - text: Security & Privacy
+              - generic [aria-hidden] [ref=f6e143]: 
+          - treeitem "User management" [ref=f6e858] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1434]: 
+            - text: User management
+          - treeitem "Microsoft Clarity" [ref=f6e860] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e1435]: 
+            - text: Microsoft Clarity
+    - main [ref=f6e150]:
+      - heading "AI Performance" [level=2] [ref=f6e1438]
+      - generic [ref=f6e1439]:
+        - generic [ref=f6e1440]: "Citation sources: Microsoft Copilots and Partners"
+        - generic [ref=f6e1443]:
+          - generic [ref=f6e1448]:
+            - tablist [ref=f6e1449]:
+              - tab "7 D" [ref=f6e1450] [cursor=pointer]
+              - tab "30 D" [ref=f6e1454] [cursor=pointer]
+              - tab "3 M" [selected] [ref=f6e1458] [cursor=pointer]
+              - tab "6 M" [ref=f6e1462] [cursor=pointer]
+              - tab "Custom" [ref=f6e1466] [cursor=pointer]
+              - tab "Compare" [ref=f6e1470] [cursor=pointer]
+            - tabpanel "3 M"
+          - button "Download" [ref=f6e1475] [cursor=pointer]:
+            - generic [ref=f6e1477]:
+              - generic [ref=f6e1478]: Download
+              - generic [aria-hidden] [ref=f6e1479]: 
+        - generic [ref=f6e1480]:
+          - generic [ref=f6e1481]:
+            - checkbox "Total Citations" [checked] [ref=f6e1482] [cursor=pointer]:
+              - generic [ref=f6e1488]:
+                - generic [ref=f6e1489]: Total Citations
+                - button "Total Citations info" [ref=f6e1490]: 
+              - generic [ref=f6e1491]: "0"
+            - checkbox "Avg. Cited Pages" [checked] [ref=f6e1494] [cursor=pointer]:
+              - generic [ref=f6e1500]:
+                - generic [ref=f6e1501]: Avg. Cited Pages
+                - button "Avg. Cited Pages info" [ref=f6e1502]: 
+              - generic [ref=f6e1503]: "0"
+          - generic [ref=f6e1506]:
+            - generic [ref=f6e1507]:
+              - generic [ref=f6e1508]: Citations
+              - generic [ref=f6e1509]: Cited Pages
+            - group "Line chart showing Citations,Cited Pages from August 29, 2026 to November 28, 2026. Citations:0,Cited Pages:0. Toggle checkboxes to show the selected options in chart" [ref=f6e1511]:
+              - img "Line chart showing Citations,Cited Pages from August 29, 2026 to November 28, 2026. Citations:0,Cited Pages:0. Toggle checkboxes to show the selected options in chart" [ref=f6e1512]:
+                - img "Line chart showing Citations,Cited Pages from August 29, 2026 to November 28, 2026. Citations:0,Cited Pages:0. Toggle checkboxes to show the selected options in chart" [ref=f6e1513]
+              - table [ref=f6e1515]:
+                - rowgroup [ref=f6e1516]:
+                  - row [ref=f6e1517]:
+                    - columnheader "Date" [ref=f6e1518]
+                    - columnheader "October 15, 2026" [ref=f6e1519]
+                    - columnheader "October 16, 2026" [ref=f6e1520]
+                    - columnheader "October 17, 2026" [ref=f6e1521]
+                    - columnheader "October 18, 2026" [ref=f6e1522]
+                    - columnheader "October 19, 2026" [ref=f6e1523]
+                    - columnheader "October 20, 2026" [ref=f6e1524]
+                    - columnheader "October 21, 2026" [ref=f6e1525]
+                    - columnheader "October 22, 2026" [ref=f6e1526]
+                    - columnheader "October 23, 2026" [ref=f6e1527]
+                    - columnheader "October 24, 2026" [ref=f6e1528]
+                    - columnheader "October 25, 2026" [ref=f6e1529]
+                    - columnheader "October 26, 2026" [ref=f6e1530]
+                    - columnheader "October 27, 2026" [ref=f6e1531]
+                    - columnheader "October 28, 2026" [ref=f6e1532]
+                    - columnheader "October 29, 2026" [ref=f6e1533]
+                    - columnheader "October 30, 2026" [ref=f6e1534]
+                    - columnheader "October 31, 2026" [ref=f6e1535]
+                    - columnheader "November 01, 2026" [ref=f6e1536]
+                    - columnheader "November 02, 2026" [ref=f6e1537]
+                    - columnheader "November 03, 2026" [ref=f6e1538]
+                    - columnheader "November 04, 2026" [ref=f6e1539]
+                    - columnheader "November 05, 2026" [ref=f6e1540]
+                    - columnheader "November 06, 2026" [ref=f6e1541]
+                    - columnheader "November 07, 2026" [ref=f6e1542]
+                    - columnheader "November 08, 2026" [ref=f6e1543]
+                    - columnheader "November 09, 2026" [ref=f6e1544]
+                    - columnheader "November 10, 2026" [ref=f6e1545]
+                    - columnheader "November 11, 2026" [ref=f6e1546]
+                    - columnheader "November 12, 2026" [ref=f6e1547]
+                    - columnheader "November 13, 2026" [ref=f6e1548]
+                    - columnheader "November 14, 2026" [ref=f6e1549]
+                    - columnheader "November 15, 2026" [ref=f6e1550]
+                    - columnheader "November 16, 2026" [ref=f6e1551]
+                    - columnheader "November 17, 2026" [ref=f6e1552]
+                    - columnheader "November 18, 2026" [ref=f6e1553]
+                    - columnheader "November 19, 2026" [ref=f6e1554]
+                    - columnheader "November 20, 2026" [ref=f6e1555]
+                    - columnheader "November 21, 2026" [ref=f6e1556]
+                    - columnheader "November 22, 2026" [ref=f6e1557]
+                    - columnheader "November 23, 2026" [ref=f6e1558]
+                    - columnheader "November 24, 2026" [ref=f6e1559]
+                    - columnheader "November 25, 2026" [ref=f6e1560]
+                    - columnheader "November 26, 2026" [ref=f6e1561]
+                    - columnheader "November 27, 2026" [ref=f6e1562]
+                - rowgroup [ref=f6e1563]:
+                  - row [ref=f6e1564]:
+                    - cell "Total Citations" [ref=f6e1565]
+                    - cell "0" [ref=f6e1566]
+                    - cell "0" [ref=f6e1567]
+                    - cell "0" [ref=f6e1568]
+                    - cell "0" [ref=f6e1569]
+                    - cell "0" [ref=f6e1570]
+                    - cell "0" [ref=f6e1571]
+                    - cell "0" [ref=f6e1572]
+                    - cell "0" [ref=f6e1573]
+                    - cell "0" [ref=f6e1574]
+                    - cell "0" [ref=f6e1575]
+                    - cell "0" [ref=f6e1576]
+                    - cell "0" [ref=f6e1577]
+                    - cell "0" [ref=f6e1578]
+                    - cell "0" [ref=f6e1579]
+                    - cell "0" [ref=f6e1580]
+                    - cell "0" [ref=f6e1581]
+                    - cell "0" [ref=f6e1582]
+                    - cell "0" [ref=f6e1583]
+                    - cell "0" [ref=f6e1584]
+                    - cell "0" [ref=f6e1585]
+                    - cell "0" [ref=f6e1586]
+                    - cell "0" [ref=f6e1587]
+                    - cell "0" [ref=f6e1588]
+                    - cell "0" [ref=f6e1589]
+                    - cell "0" [ref=f6e1590]
+                    - cell "0" [ref=f6e1591]
+                    - cell "0" [ref=f6e1592]
+                    - cell "0" [ref=f6e1593]
+                    - cell "0" [ref=f6e1594]
+                    - cell "0" [ref=f6e1595]
+                    - cell "0" [ref=f6e1596]
+                    - cell "0" [ref=f6e1597]
+                    - cell "0" [ref=f6e1598]
+                    - cell "0" [ref=f6e1599]
+                    - cell "0" [ref=f6e1600]
+                    - cell "0" [ref=f6e1601]
+                    - cell "0" [ref=f6e1602]
+                    - cell "0" [ref=f6e1603]
+                    - cell "0" [ref=f6e1604]
+                    - cell "0" [ref=f6e1605]
+                    - cell "0" [ref=f6e1606]
+                    - cell "0" [ref=f6e1607]
+                    - cell "0" [ref=f6e1608]
+                    - cell "0" [ref=f6e1609]
+                  - row [ref=f6e1610]:
+                    - cell "Avg. Cited Pages" [ref=f6e1611]
+                    - cell "0" [ref=f6e1612]
+                    - cell "0" [ref=f6e1613]
+                    - cell "0" [ref=f6e1614]
+                    - cell "0" [ref=f6e1615]
+                    - cell "0" [ref=f6e1616]
+                    - cell "0" [ref=f6e1617]
+                    - cell "0" [ref=f6e1618]
+                    - cell "0" [ref=f6e1619]
+                    - cell "0" [ref=f6e1620]
+                    - cell "0" [ref=f6e1621]
+                    - cell "0" [ref=f6e1622]
+                    - cell "0" [ref=f6e1623]
+                    - cell "0" [ref=f6e1624]
+                    - cell "0" [ref=f6e1625]
+                    - cell "0" [ref=f6e1626]
+                    - cell "0" [ref=f6e1627]
+                    - cell "0" [ref=f6e1628]
+                    - cell "0" [ref=f6e1629]
+                    - cell "0" [ref=f6e1630]
+                    - cell "0" [ref=f6e1631]
+                    - cell "0" [ref=f6e1632]
+                    - cell "0" [ref=f6e1633]
+                    - cell "0" [ref=f6e1634]
+                    - cell "0" [ref=f6e1635]
+                    - cell "0" [ref=f6e1636]
+                    - cell "0" [ref=f6e1637]
+                    - cell "0" [ref=f6e1638]
+                    - cell "0" [ref=f6e1639]
+                    - cell "0" [ref=f6e1640]
+                    - cell "0" [ref=f6e1641]
+                    - cell "0" [ref=f6e1642]
+                    - cell "0" [ref=f6e1643]
+                    - cell "0" [ref=f6e1644]
+                    - cell "0" [ref=f6e1645]
+                    - cell "0" [ref=f6e1646]
+                    - cell "0" [ref=f6e1647]
+                    - cell "0" [ref=f6e1648]
+                    - cell "0" [ref=f6e1649]
+                    - cell "0" [ref=f6e1650]
+                    - cell "0" [ref=f6e1651]
+                    - cell "0" [ref=f6e1652]
+                    - cell "0" [ref=f6e1653]
+                    - cell "0" [ref=f6e1654]
+                    - cell "0" [ref=f6e1655]
+            - generic [ref=f6e1656]:
+              - generic [ref=f6e1657]: Citations
+              - generic [ref=f6e1662]: Cited Pages
+        - heading "List By" [level=3] [ref=f6e1667]
+        - generic [ref=f6e1668]:
+          - generic [ref=f6e1671]:
+            - tablist "List By" [ref=f6e1672]:
+              - tab "Grounding Queries" [selected] [ref=f6e1673] [cursor=pointer]
+              - tab "Pages" [ref=f6e1677] [cursor=pointer]
+            - tabpanel "Grounding Queries"
+          - button "Download all" [disabled] [ref=f6e1682] [cursor=pointer]:
+            - generic [ref=f6e1684]:
+              - generic [ref=f6e1685]: Download all
+              - generic [aria-hidden] [ref=f6e1686]: 
+        - generic [ref=f6e1688]:
+          - generic [ref=f6e1689]:
+            - generic [ref=f6e1692]:
+              - generic [aria-hidden] [ref=f6e1694]: 
+              - textbox [ref=f6e1695]:
+                - /placeholder: Search your query
+            - button "Search" [ref=f6e1696] [cursor=pointer]
+          - generic [ref=f6e1700]: No data available
+          - grid "AI Search Queries Report" [ref=f6e1706]:
+            - row [ref=f6e1707]:
+              - columnheader [ref=f6e1708] [cursor=pointer]:
+                - button "Grounding Query, sortable" [ref=f6e1710]:
+                  - generic [ref=f6e1711]: Grounding Query
+              - button [aria-hidden] [ref=f6e1712]
+              - columnheader [ref=f6e1713] [cursor=pointer]:
+                - button "Intent, sortable" [ref=f6e1715]:
+                  - generic [ref=f6e1716]: Intent
+              - button [aria-hidden] [ref=f6e1717]
+              - columnheader [ref=f6e1718] [cursor=pointer]:
+                - button "Topic, sortable" [ref=f6e1720]:
+                  - generic [ref=f6e1721]: Topic
+              - button [aria-hidden] [ref=f6e1722]
+              - columnheader [ref=f6e1723] [cursor=pointer]:
+                - button "Citations, sortable, sorted descending order" [ref=f6e1725]:
+                  - generic [ref=f6e1726]: Citations
+                  - generic [aria-hidden] [ref=f6e1727]: 
+              - button [aria-hidden] [ref=f6e1728]
+              - columnheader [ref=f6e1729] [cursor=pointer]:
+                - button "Citation Share, sortable" [ref=f6e1731]:
+                  - generic [ref=f6e1732]: Citation Share
+              - button [aria-hidden] [ref=f6e1733]
+            - paragraph [ref=f6e1735]: No data available
+          - navigation [ref=f6e1736]:
+            - generic [ref=f6e1737]: 0 rows
+        - generic [ref=f6e1740]:
+          - generic [aria-hidden] [ref=f6e1741]: 
+          - paragraph [ref=f6e1742]: The data shown below represents a sample of overall activity. Results may be refined as additional data is processed
+          - link "learnmore" [ref=f6e1744] [cursor=pointer]:
+            - /url: /webmasters/help/9f8e7d6c
+            - generic [ref=f6e1745]: Learn more
+        - generic [ref=f6e1749]:
+          - generic [aria-hidden] [ref=f6e1750]: 
+          - paragraph [ref=f6e1751]: Intent and topic labels are AI generated and can filter potentially unsafe queries.
+          - link "learnmore" [ref=f6e1753] [cursor=pointer]:
+            - /url: /webmasters/help/9f8e7d6c
+            - generic [ref=f6e1754]: Learn more

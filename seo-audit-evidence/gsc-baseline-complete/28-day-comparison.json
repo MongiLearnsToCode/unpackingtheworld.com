@@ -1,0 +1,20 @@
+{
+  "previous_28_days": {
+    "start": "2026-10-03",
+    "end": "2026-10-30",
+    "days": 28,
+    "clicks": 0,
+    "impressions": 49,
+    "ctr_percent": 0.0,
+    "approx_weighted_position": 68.98
+  },
+  "current_28_days": {
+    "start": "2026-10-31",
+    "end": "2026-11-27",
+    "days": 28,
+    "clicks": 1,
+    "impressions": 267,
+    "ctr_percent": 0.375,
+    "approx_weighted_position": 26.97
+  }
+}

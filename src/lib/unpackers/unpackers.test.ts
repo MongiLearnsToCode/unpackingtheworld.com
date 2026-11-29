@@ -17,9 +17,28 @@ test("flags expired tokens", () => {
   assert.ok(r.flags.some((f) => f.severity === "bad" && f.text.startsWith("Expired")));
 });
 
-test("flags a valid future token", () => {
+test("flags future expiry without implying signature verification", () => {
   const r = unpack("jwt", token({ exp: Math.floor(Date.now() / 1000) + 86400 * 3 }))!;
   assert.ok(r.flags.some((f) => f.severity === "good"));
+});
+
+test("JWT timestamps outside the Date range do not crash decoding", () => {
+  const r = unpack("jwt", token({ exp: 1e100, nbf: -1e100, iat: 1e100 }))!;
+  assert.deepEqual(r.sections[1].json, { exp: 1e100, nbf: -1e100, iat: 1e100 });
+  assert.equal(r.flags.filter(f => f.text.includes("outside the supported date range")).length, 3);
+  assert.ok(!r.flags.some(f => f.severity === "good"));
+});
+
+test("JWT non-numeric timing claims warn instead of implying validity", () => {
+  const r = unpack("jwt", token({ exp: "tomorrow", nbf: null, iat: false }))!;
+  assert.equal(r.flags.filter(f => f.text.includes("expected a finite NumericDate")).length, 3);
+  assert.ok(!r.flags.some(f => f.severity === "good"));
+});
+
+test("JWT expiry is reached at the exact NumericDate boundary", t => {
+  t.mock.method(Date, "now", () => 1_700_000_000_000);
+  const r = unpack("jwt", token({ exp: 1_700_000_000 }))!;
+  assert.ok(r.flags.some(f => f.severity === "bad" && f.text.startsWith("Expired")));
 });
 
 test("flags alg none and missing exp", () => {

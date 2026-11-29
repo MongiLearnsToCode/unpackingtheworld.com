@@ -1,0 +1,250 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e52]:
+        - button [ref=e602] [cursor=pointer]:
+          - generic [ref=e54]: Help
+        - combobox [ref=e603]:
+          - generic [ref=e60] [cursor=pointer]: EN
+          - generic [aria-hidden] [ref=e62] [cursor=pointer]: 
+        - button [ref=e604] [cursor=pointer]:
+          - generic [ref=e64]: Sign In
+    - main [ref=e68]:
+      - generic [ref=e605] [cursor=pointer]:
+        - generic [ref=e70]:
+          - generic [ref=e71]: Sign up now to get $500 in search advertising when you spend $250 in Microsoft Advertising.
+          - link [ref=e606]:
+            - /url: https://about.ads.microsoft.com/en/h/a/microsoft-advertising?s_cid=en-us-acq-onemsft-src_webmastertools-sub_wmtui#offer-details
+            - text: Terms and Conditions Apply.
+        - generic [aria-hidden] [ref=e73]: 
+      - generic [ref=e76]:
+        - generic [ref=e77]: Want more users for your site?
+        - generic [ref=e78]: Get your site's performance data, take advantage of free SEO/GEO tools and analyse insights to improve your page rankings on Bing search results.
+        - button [ref=e607] [cursor=pointer]:
+          - generic [ref=e80]: Get started
+      - generic [ref=e185]:
+        - generic [ref=e186]: Get insights into your site
+        - generic [ref=e187]: Understand what leads people to your site, what people are searching for and focus on increasing traffic to your site with our reports and tools and get personalised messages and alerts for your sites.
+        - generic [ref=e188]:
+          - generic [ref=e189]: Dashboard
+          - generic [ref=e203]: SEO/GEO tools
+          - generic [ref=e220]: Reporting tools
+          - generic [ref=e244]: Diagnostic tools
+          - generic [ref=e263]: Communication
+          - button [ref=e608] [cursor=pointer]:
+            - generic [ref=e276]:
+              - generic [ref=e277]:
+                - text: Sign Up
+                - generic [aria-hidden] [ref=e278]: 
+              - generic [ref=e279]: to see more insights
+      - generic [ref=e280]:
+        - generic [ref=e283]:
+          - generic [ref=e284]: SEO/GEO features
+          - generic [ref=e285]: Our unique SEO/GEO tools let you explore your site, analyse backlinks, manage keywords and more to help your website reach your targeted users fast and first.
+          - tablist [ref=e609]:
+            - tab [ref=e610] [cursor=pointer]:
+              - generic [ref=e289]:
+                - generic [ref=e290]:
+                  - generic [aria-hidden] [ref=e291]: 
+                  - generic [ref=e292]: Backlinks
+                - generic [ref=e293]: Your sites backlink profile helps analyse the referring pages, domains and anchor texts
+            - tab [ref=e611] [cursor=pointer]:
+              - generic [ref=e295]:
+                - generic [ref=e296]:
+                  - generic [aria-hidden] [ref=e297]: 
+                  - generic [ref=e298]: Keyword research
+                - generic [ref=e299]: Keyword Research allows you to check the phrases and keywords that searchers are querying for and their corresponding search volumes.
+            - tab [ref=e612] [cursor=pointer]:
+              - generic [ref=e301]:
+                - generic [ref=e302]:
+                  - generic [aria-hidden] [ref=e303]: 
+                  - generic [ref=e304]: SEO/GEO Report
+                - generic [ref=e305]: SEO/GEO reports contain aggregated counts of all the errors found across the entire website scanned and total pages containing errors
+            - tab [ref=e613] [cursor=pointer]:
+              - generic [ref=e307]:
+                - generic [ref=e308]:
+                  - generic [aria-hidden] [ref=e309]: 
+                  - generic [ref=e310]: Site Scan
+                - generic [ref=e311]: Site Scan is an on-demand site audit tool which crawls your site and checks for common technical SEO/GEO issues.
+          - button [ref=e615] [cursor=pointer]:
+            - generic [ref=e315]:
+              - text: Get started for free
+              - generic [aria-hidden] [ref=e316]: 
+        - generic [ref=e319]:
+          - generic [ref=e320]: Do more with your site
+          - generic [ref=e321]: Take a look at our extended features and public tools that help you manage your site
+          - generic [ref=e322]:
+            - generic [ref=e416]:
+              - generic [ref=e417]: Wordpress Plugin for URL Submission
+              - generic [ref=e418]: Bing URL Submission Plugin for WordPress enables automated submission of URLs from WordPress sites to the Bing index.
+              - link [ref=e616] [cursor=pointer]:
+                - /url: https://wordpress.org/plugins/bing-webmaster-tools/
+                - generic [ref=e420]:
+                  - text: Learn more
+                  - generic [aria-hidden] [ref=e421]: 
+            - generic [ref=e472]:
+              - generic [ref=e473]: Mobile friendly
+              - generic [ref=e474]: Check if your site is mobile friendly with the Bing Mobile Friendliness tool
+              - link [ref=e617] [cursor=pointer]:
+                - /url: https://www.bing.com/webmaster/tools/mobile-friendliness
+                - generic [ref=e476]:
+                  - text: Learn more
+                  - generic [aria-hidden] [ref=e477]: 
+      - generic [ref=e480]:
+        - generic [ref=e481]: Know more about Webmaster
+        - generic [ref=e482]: We have you covered on all your queries with our support ecosystem and extensive documentation.
+        - generic [ref=e483]:
+          - generic [ref=e484]:
+            - generic [ref=e485]:
+              - generic [aria-hidden] [ref=e487]: 
+              - generic [ref=e488]: Guidelines
+            - generic [ref=e489]: The Bing Webmaster guidelines cover a broad range of topics and will help you get your site indexed and discovered on Bing
+            - link [ref=e618] [cursor=pointer]:
+              - /url: https://www.bing.com/webmaster/help/webmaster-guidelines-30fba23a
+              - text: Learn more
+              - generic [aria-hidden] [ref=e491]: 
+          - generic [ref=e492]:
+            - generic [ref=e493]:
+              - generic [aria-hidden] [ref=e495]: 
+              - generic [ref=e496]: API Access
+            - generic [ref=e497]: The Bing Webmaster Application Programming Interface (API), enables webmasters to programmatically access their website information
+            - link [ref=e619] [cursor=pointer]:
+              - /url: https://docs.microsoft.com/bingwebmaster/
+              - text: Learn more
+              - generic [aria-hidden] [ref=e499]: 
+          - generic [ref=e500]:
+            - generic [ref=e501]:
+              - generic [aria-hidden] [ref=e503]: 
+              - generic [ref=e504]: Help Center
+            - generic [ref=e505]: The Webmaster How-To-Center provides you with assistance and help on specific topics and sections of our tools
+            - link [ref=e620] [cursor=pointer]:
+              - /url: https://www.bing.com/webmaster/help
+              - text: Learn more
+              - generic [aria-hidden] [ref=e507]: 
+          - generic [ref=e508]:
+            - generic [ref=e509]:
+              - generic [aria-hidden] [ref=e511]: 
+              - generic [ref=e512]: Support
+            - generic [ref=e513]: Get support with issues or questions you are facing on Webmaster tools
+            - link [ref=e621] [cursor=pointer]:
+              - /url: https://www.bing.com/webmaster/help/webmaster-support-24ab5ebf
+              - text: Learn more
+              - generic [aria-hidden] [ref=e515]: 
+          - generic [ref=e516]:
+            - generic [ref=e517]:
+              - generic [aria-hidden] [ref=e519]: 
+              - generic [ref=e520]: Blog
+            - generic [ref=e521]: Stay in touch with the latest updates and announcements from our blog
+            - link [ref=e622] [cursor=pointer]:
+              - /url: https://blogs.bing.com/webmaster
+              - text: Learn more
+              - generic [aria-hidden] [ref=e523]: 
+          - generic [ref=e524]:
+            - generic [ref=e525]:
+              - generic [aria-hidden] [ref=e527]: 
+              - generic [ref=e528]: URL Submission API
+            - generic [ref=e529]: Easy to plug-in API solution that websites can call to notify Bing on content updated, allowing instant crawling, indexing and discovery of your site content.
+            - link [ref=e623] [cursor=pointer]:
+              - /url: https://www.bing.com/webmasters/url-submission-api
+              - text: Learn more
+              - generic [aria-hidden] [ref=e531]: 
+      - generic [ref=e534]:
+        - generic [ref=e535]: Follow us on
+        - generic [ref=e536]:
+          - link [ref=e624] [cursor=pointer]:
+            - /url: https://www.facebook.com/Bingwebmaster/
+          - link [ref=e625] [cursor=pointer]:
+            - /url: https://twitter.com/BingWMC
+      - generic [ref=e550]:
+        - generic [ref=e551]:
+          - generic [ref=e552]:
+            - paragraph [ref=e553]: Dev centers
+            - list [ref=e554]:
+              - listitem [ref=e555]:
+                - link [ref=e626] [cursor=pointer]:
+                  - /url: https://dev.windows.com/
+                  - text: Windows
+              - listitem [ref=e557]:
+                - link [ref=e627] [cursor=pointer]:
+                  - /url: https://developer.microsoft.com/en-us/office
+                  - text: Office
+              - listitem [ref=e559]:
+                - link [ref=e628] [cursor=pointer]:
+                  - /url: https://www.visualstudio.com/
+                  - text: Visual Studio
+              - listitem [ref=e561]:
+                - link [ref=e629] [cursor=pointer]:
+                  - /url: https://azure.microsoft.com/documentation
+                  - text: Microsoft Azure
+          - generic [ref=e563]:
+            - paragraph [ref=e564]: Bing Services
+            - list [ref=e565]:
+              - listitem [ref=e566]:
+                - link [ref=e630] [cursor=pointer]:
+                  - /url: https://www.bing.com/partners
+                  - text: Bing for partners
+              - listitem [ref=e568]:
+                - link [ref=e631] [cursor=pointer]:
+                  - /url: https://bingplaces.com/
+                  - text: Bing Places
+              - listitem [ref=e570]:
+                - link [ref=e632] [cursor=pointer]:
+                  - /url: http://about.ads.microsoft.com/en-us/home
+                  - text: Microsoft Advertising
+              - listitem [ref=e572]:
+                - link [ref=e633] [cursor=pointer]:
+                  - /url: https://www.bing.com/dev/dev-center
+                  - text: Bing Developer Center
+              - listitem [ref=e574]:
+                - link [ref=e634] [cursor=pointer]:
+                  - /url: /widget/knowledge
+                  - text: Bing Knowledge widget
+              - listitem [ref=e576]:
+                - link [ref=e635] [cursor=pointer]:
+                  - /url: https://www.microsoft.com/translator/business/web/
+                  - text: Bing Translator widget
+          - generic [ref=e578]:
+            - paragraph [ref=e579]: Blogs
+            - list [ref=e580]:
+              - listitem [ref=e581]:
+                - link [ref=e636] [cursor=pointer]:
+                  - /url: http://blogs.bing.com/webmaster
+                  - text: Bing webmaster blog
+              - listitem [ref=e583]:
+                - link [ref=e637] [cursor=pointer]:
+                  - /url: http://blogs.bing.com/search
+                  - text: Bing search blog
+        - generic [ref=e585]:
+          - combobox [ref=e638]:
+            - generic [ref=e589] [cursor=pointer]: English (United States)
+            - generic [aria-hidden] [ref=e591] [cursor=pointer]: 
+          - list [ref=e592]:
+            - listitem [ref=e593]:
+              - link [ref=e639] [cursor=pointer]:
+                - /url: https://privacy.microsoft.com/en-US/microsoft-consumer-health-data-privacy-policy
+                - text: Consumer Health Privacy
+            - listitem [ref=e595]:
+              - link [ref=e640] [cursor=pointer]:
+                - /url: http://go.microsoft.com/fwlink/?LinkId=248686
+                - text: Privacy and Cookies
+            - listitem [ref=e597]:
+              - link [ref=e641] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/servicesagreement/
+                - text: Legal
+            - listitem [ref=e599]:
+              - link [ref=e642] [cursor=pointer]:
+                - /url: https://www.bing.com/webmasters/help/webmaster-support-24ab5ebf
+                - text: Contact us
+            - listitem [ref=e601]: © 2026 Microsoft
+  - generic:
+    - generic:
+      - dialog:
+        - document [ref=e643]:
+          - generic [ref=e646]:
+            - generic [ref=e647]:
+              - text: Please sign in
+              - generic [ref=e648]: Choose an account convenient to you
+            - generic [ref=e650]:
+              - img "logo_microsoft" [ref=e652] [cursor=pointer]
+              - img "logo_google" [ref=e674] [cursor=pointer]
+              - img "logo_facebook" [ref=e693] [cursor=pointer]

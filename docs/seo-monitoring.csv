@@ -1,0 +1,41 @@
+review_date,phase,source,window_start,window_end,segment,metric,value,notes
+2026-11-29,baseline,GSC Web,2026-10-31,2026-11-27,whole historical domain,clicks,1,Leading rows concern legacy articles
+2026-11-29,baseline,GSC Web,2026-10-31,2026-11-27,whole historical domain,impressions,267,Separate current developer-product pages going forward
+2026-11-29,baseline,GSC Web,2026-10-31,2026-11-27,whole historical domain,displayed_ctr_percent,0.4,Very small click sample
+2026-11-29,baseline,GSC Web,2026-10-31,2026-11-27,whole historical domain,average_position,27,Not a target-keyword ranking
+2026-11-29,baseline,GSC URL Inspection,,,/app,index_status,discovered_not_indexed,No recorded crawl at capture
+2026-11-29,baseline,GSC Generative AI beta,2026-08-28,2026-11-27,whole historical domain,impressions,14,Mostly legacy article pages
+2026-11-29,baseline,PSI Lighthouse,,,homepage_mobile,performance,100,Single pre-release lab run; field CWV insufficient
+2026-11-29,baseline,PSI Lighthouse,,,app_mobile,performance,100,Single pre-release lab run; not an interaction or INP test
+2026-11-29,implementation,Cloudflare RUM,,,unpackingtheworld.com,status,off,Changed from on and read back
+2026-11-29,local_verification,unit_tests,,,repository,passed,157,Full suite passed with OpenSSL subprocess permissions
+2026-11-29,local_verification,browser,,,13_public_documents,layout_checks_passed,39,390 768 and 1280 pixel viewports
+2026-12-29,review_30_days,planned_review,,,site,status,pending,Adjust review dates relative to actual release
+2027-01-28,review_60_days,planned_review,,,site,status,pending,Compare like-for-like periods and page cohorts
+2027-02-27,review_90_days,planned_review,,,site,status,pending,Prioritize second-wave content using observed evidence
+2026-11-29,release,Cloudflare Worker,,,production,version,f7fed3b2-d7ff-4734-877e-73be2a5c2c22,Explicitly authorized production deployment
+2026-11-29,release,GSC Sitemap,,,canonical_documents,discovered_urls,13,Success; submitted and read 29 November
+2026-11-29,release,GSC URL Inspection,,,/app,indexing_request,accepted,Live test passed; priority crawl queue; actual indexing pending observation
+2026-11-29,release,Bing Sitemap,,,canonical_documents,status,Processing,Submission success confirmed; old two-URL count historical
+2026-11-29,baseline,GSC Web,2026-08-28,2026-11-27,whole historical domain,clicks,2,Three-month table captures are partial
+2026-11-29,baseline,GSC Web,2026-08-28,2026-11-27,whole historical domain,impressions,544,Mostly legacy publication content
+2026-11-29,baseline,Bing Search,2026-10-14,2026-11-27,whole historical domain,clicks,0,Displayed baseline period
+2026-11-29,baseline,Bing Search,2026-10-14,2026-11-27,whole historical domain,impressions,15,Legacy query examples
+2026-11-29,baseline,Bing AI,2026-10-15,2026-11-27,whole historical domain,citations,0,Displayed baseline; not post-release outcome
+2026-11-29,release,Lighthouse 13.6.0 local,,,homepage_mobile,performance,100,Single simulated mobile lab run; PSI UI resolution error
+2026-11-29,release,Lighthouse 13.6.0 local,,,app_mobile,performance,93,Single simulated mobile lab run; not field CWV or INP
+2026-11-29,release,Vite build,,,homepage_initial_js,bytes,74490,Previously approximately 255400 bytes; decoders moved to app chunk
+2026-11-29,release,production_browser,,,13_public_documents,layout_checks_passed,39,No overflow or page errors; clean-context synthetic input stayed local
+2026-11-29,followup,Cloudflare Worker,,,production,version,52ec457a-852d-475b-af82-af20322b83f3,JWT robustness fix and approved reviewer attribution deployed
+2026-11-29,followup,GSC URL Inspection,,,/app,index_status,indexed,Stored inspection says URL is on Google; no repeat indexing request
+2026-11-29,followup,GSC captured tables,2026-08-28,2026-11-27,exposed_queries,rows,86,All table rows counted against UI total; withheld queries unavailable
+2026-11-29,followup,GSC captured tables,2026-08-28,2026-11-27,pages,rows,45,All four metrics; page/property aggregation differs
+2026-11-29,baseline_comparison,GSC daily table,2026-10-03,2026-10-30,whole historical domain,clicks,0,Preceding 28-day window derived from daily rows
+2026-11-29,baseline_comparison,GSC daily table,2026-10-03,2026-10-30,whole historical domain,impressions,49,Mostly retired publication context; not developer release attribution
+2026-11-29,followup,maintainer_signoff,,,five_reviewed_pages,status,approved,Explicit facts and public reviewer-attribution approval received
+2026-11-29,followup,Google AI Mode,,,fixed_answer_panel,answers,9,Eight distinct prompts plus repeated brand; model undisclosed; no market-share inference
+2026-11-29,followup,unit_tests,,,repository,passed,160,Three JWT regression cases added
+2026-11-29,followup,live_HTTP_checks,,,production,passed,19,Read-only status canonical sitemap and alias checks
+2026-11-29,followup,production_browser,,,13_public_documents,layout_checks_passed,39,No page errors; attribution and cached offline checks also passed
+2026-11-29,decision,second_wave_review,,,additional_task_pages,status,defer,No independent demand/support signal; candidate gates documented
+2026-11-29,followup,Bing Sitemap,,,canonical_documents,status,Success,Follow-up: 13 discovered URLs; zero errors/warnings; no repeat submission

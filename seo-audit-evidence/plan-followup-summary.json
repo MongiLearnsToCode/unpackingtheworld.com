@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "productionVersion": "52ec457a-852d-475b-af82-af20322b83f3",
+  "testsPassed": 160,
+  "typeDiagnostics": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "build": "passed",
+  "productionBrowserLayouts": 39,
+  "reviewedPages": 5,
+  "cachedOfflineDecode": "passed",
+  "liveChecksPassed": 19,
+  "appGoogleStoredStatus": "indexed; URL is on Google",
+  "bingSitemap": {
+    "status": "Success",
+    "discoveredUrls": 13,
+    "errors": 0,
+    "warnings": 0
+  },
+  "baseline": "Complete exposed three-month and 28-day tables, converted CSVs and daily-derived previous-28-day comparison",
+  "aiSample": {
+    "engine": "Google AI Mode",
+    "distinctPrompts": 8,
+    "answers": 9,
+    "model": "UI undisclosed",
+    "otherEngines": "Access unavailable; see answer baseline"
+  },
+  "expansionDecision": "Defer extra task pages until supporting evidence",
+  "remainingTask": "T25 future reviews on 2026-12-29, 2027-01-28, 2027-02-27",
+  "performanceNote": "Preceding release Lighthouse results retained; small follow-up not remeasured"
+}

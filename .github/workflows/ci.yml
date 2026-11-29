@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   pull_request:
 
 concurrency:
@@ -32,21 +32,12 @@ jobs:
       - name: Production build (includes prerender)
         run: npm run build
 
-      - name: Prerendered output is present and has content
-        run: |
-          set -euo pipefail
-          test -s dist/index.html
-          test -s dist/app.html
-          test -s dist/404.html
-          test -s dist/sitemap.xml
-          grep -q '<h1' dist/index.html
-          grep -q 'application/ld+json' dist/index.html
-          node -e "const h=require('fs').readFileSync('dist/index.html','utf8'); if(/<!--app-html-->|<!--seo-jsonld-->/.test(h)) { console.error('prerender placeholders survived'); process.exit(1) }"
+      # npm run build includes the independent check-seo.mjs output contract.
 
       - name: No secrets in tracked files
         run: |
           set -euo pipefail
-          if git grep -nE -- 'BEGIN (RSA |EC |OPENSSH |)?PRIVATE KEY|APPSUMO_CLIENT_SECRET' -- . \
-              ':(exclude)README.md' ':(exclude)docs' ':(exclude)tasks/*' ':(exclude)**/*.test.ts'; then
+          if git grep -lE -- '-----BEGIN (RSA |EC |OPENSSH |ENCRYPTED )?PRIVATE KEY-----|(^|[^A-Za-z0-9_])(ghp_|github_pat_|sk_live_|polar_oat_)[A-Za-z0-9_]{20,}' -- . \
+              ':(exclude).github/workflows/ci.yml' ':(exclude)README.md' ':(exclude)docs' ':(exclude)tasks/*' ':(exclude)**/*.test.ts'; then
             echo "Secret-like content found"; exit 1
           fi

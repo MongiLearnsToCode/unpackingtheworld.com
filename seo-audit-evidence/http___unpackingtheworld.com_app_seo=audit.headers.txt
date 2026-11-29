@@ -1,0 +1,16 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Sun, 29 Nov 2026 13:00:03 GMT
+Content-Length: 0
+Connection: keep-alive
+Location: https://unpackingtheworld.com/app?seo=audit
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Content-Security-Policy: default-src 'self'; base-uri 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://devpages.io https://api.producthunt.com https://nicklaunches.com; connect-src 'self'; object-src 'none'; form-action 'self'; frame-ancestors 'none'
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=gL6UaRerOZMAfe83ydsNwJM9eBS1VNkc6z9w6bltBDa8RSfNfhss8go%2FCk6ks0sj2lpERRTIRTyHyoqYFqxBCSRZ1lO9e0Db0rPgoh4pFFr0iW7n7ALXNkn0%2BY6RO5SsNfjpA7iCfOA%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a621cb0be84b73ba-JNB
+alt-svc: h3=":443"; ma=86400
+

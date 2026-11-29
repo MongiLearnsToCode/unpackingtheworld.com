@@ -1,6 +1,7 @@
 export interface EntitlementPayload {
   v: 1;
   tier: "pro";
+  source?: "review" | "polar";
   lid: string;
   iat: number;
   exp: number;
@@ -34,13 +35,16 @@ export async function signEntitlementToken(
   licenseKey: string,
   privateKeyPem: string,
   nowSeconds = Math.floor(Date.now() / 1000),
+  lifetimeSeconds = TOKEN_LIFETIME_SECONDS,
+  source?: "review" | "polar",
 ): Promise<string> {
   const payload: EntitlementPayload = {
     v: 1,
     tier: "pro",
     lid: await licenseHash(licenseKey),
     iat: nowSeconds,
-    exp: nowSeconds + TOKEN_LIFETIME_SECONDS,
+    exp: nowSeconds + lifetimeSeconds,
+    ...(source ? { source } : {}),
   };
   const body = base64url(new TextEncoder().encode(JSON.stringify(payload)));
   const key = await crypto.subtle.importKey("pkcs8", pemToDer(privateKeyPem), { name: "Ed25519" }, false, ["sign"]);

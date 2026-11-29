@@ -4,7 +4,7 @@ import { writable } from "svelte/store";
  * Free:  JWT, Base64/Base64url, URL, HTML entities, timestamps, UUIDs, PEM basics.
  * Pro:   X.509 certificates, nested chaining, cron, User-Agent, headers/cookies,
  *        archive peeker and local history.
- * Single AppSumo tier: "pro". Owner-confirmed 2026-11-20 (Open Question 1).
+ * One Pro tier, purchased through Polar or AppSumo.
  */
 export const GRACE_DAYS = 7;
 export const GRACE_MS = GRACE_DAYS * 24 * 60 * 60 * 1000;
@@ -30,6 +30,7 @@ export type FeatureId = keyof typeof FEATURES;
 export type Tier = "free" | "pro";
 
 interface TokenPayload {
+  source?: "review" | "polar";
   v: 1;
   tier: "pro";
   lid: string;
@@ -43,6 +44,7 @@ interface Stored {
 }
 
 interface State {
+  source?: "review" | "polar";
   tier: Tier;
   token: string | null;
   lastOnlineCheck: number;
@@ -142,8 +144,9 @@ export async function verifyToken(token: string, keyHex = publicKeyHex, now = Da
 }
 
 export async function activateToken(token: string, now = Date.now()): Promise<boolean> {
-  if (!(await verifyToken(token, publicKeyHex, now))) return false;
-  setState({ tier: "pro", token, lastOnlineCheck: now, revoked: false });
+  const payload = await verifyToken(token, publicKeyHex, now);
+  if (!payload) return false;
+  setState({ source: payload.source, tier: "pro", token, lastOnlineCheck: now, revoked: false });
   writeStored({ token, lastOnlineCheck: now });
   return true;
 }
@@ -164,7 +167,7 @@ export async function loadEntitlements(now = Date.now()): Promise<void> {
     deactivate();
     return;
   }
-  setState({ tier: "pro", token: stored.token, lastOnlineCheck: stored.lastOnlineCheck, revoked: false });
+  setState({ source: (await verifyToken(stored.token, publicKeyHex, now))?.source, tier: "pro", token: stored.token, lastOnlineCheck: stored.lastOnlineCheck, revoked: false });
 }
 
 export function noteOfflineFailure(now = Date.now()): void {
@@ -172,8 +175,8 @@ export function noteOfflineFailure(now = Date.now()): void {
   if (now - state.lastOnlineCheck > GRACE_MS) deactivate();
 }
 
-export async function checkStatusOnline(now = Date.now()): Promise<void> {
-  if (state.tier !== "pro" || !state.token) return;
+export async function checkStatusOnline(now = Date.now()): Promise<"active" | "inactive" | "unavailable" | "not-pro"> {
+  if (state.tier !== "pro" || !state.token) return "not-pro";
   try {
     const response = await fetch("/api/license/status", {
       method: "POST",
@@ -182,17 +185,23 @@ export async function checkStatusOnline(now = Date.now()): Promise<void> {
     });
     if (!response.ok) {
       noteOfflineFailure(now);
-      return;
+      return "unavailable";
     }
     const data = (await response.json()) as { active?: boolean };
     if (data.active === false) {
       deactivate();
-      return;
+      return "inactive";
+    }
+    if (data.active !== true) {
+      noteOfflineFailure(now);
+      return "unavailable";
     }
     setState({ ...state, lastOnlineCheck: now, revoked: false });
     writeStored({ token: state.token, lastOnlineCheck: now });
+    return "active";
   } catch {
     noteOfflineFailure(now);
+    return "unavailable";
   }
 }
 

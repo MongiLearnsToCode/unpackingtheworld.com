@@ -5,13 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/icons.mjs && node scripts/prerender.mjs",
+    "build": "vite build && node scripts/icons.mjs && node scripts/prerender.mjs && node --experimental-strip-types scripts/check-seo.mjs",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json --noEmit",
     "test": "node --experimental-strip-types --test src/lib/unpackers/*.test.ts src/lib/archive/*.test.ts src/lib/*.test.ts worker/*.test.ts",
-    "dev:worker": "wrangler dev",
+    "dev:worker": "wrangler dev --infer-origin-from-routes=false",
     "deploy": "npm run build && wrangler deploy",
-    "support:lookup": "node scripts/support-lookup.mjs"
+    "support:lookup": "node scripts/support-lookup.mjs",
+    "check:seo": "node --experimental-strip-types scripts/check-seo.mjs",
+    "check:seo:live": "node --experimental-strip-types scripts/check-seo-live.mjs"
   },
   "dependencies": {
     "@fontsource-variable/geist": "5.3.0",

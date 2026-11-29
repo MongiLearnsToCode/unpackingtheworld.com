@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//unpacking_the_world//SEO Reviews//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seo-review-30-20261129@unpackingtheworld.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:unpacking_the_world SEO 30-day review
+DESCRIPTION:Run npm run check:seo:live. Review Google and Bing indexing\, c
+ urrent-product queries\, AI citations and crawl errors. Follow docs/seo-re
+ views/monitoring-runbook.md.
+END:VEVENT
+BEGIN:VEVENT
+UID:seo-review-60-20261129@unpackingtheworld.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:unpacking_the_world SEO 60-day review
+DESCRIPTION:Run npm run check:seo:live. Review Google and Bing indexing\, c
+ urrent-product queries\, AI citations and crawl errors. Follow docs/seo-re
+ views/monitoring-runbook.md.
+END:VEVENT
+BEGIN:VEVENT
+UID:seo-review-90-20261129@unpackingtheworld.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:unpacking_the_world SEO 90-day review
+DESCRIPTION:Run npm run check:seo:live. Review Google and Bing indexing\, c
+ urrent-product queries\, AI citations and crawl errors. Follow docs/seo-re
+ views/monitoring-runbook.md.
+END:VEVENT
+END:VCALENDAR

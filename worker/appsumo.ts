@@ -2,6 +2,7 @@ import { applyEvent, getLicense, idempotencyKey, markProcessed, wasProcessed } f
 import { licenseHash, signEntitlementToken, verifyEntitlementToken } from "./token.ts";
 import type { Env } from "./types.ts";
 import { log, warn } from "./log.ts";
+import { polarStatus } from "./polar.ts";
 
 const ALLOWED_EVENTS = new Set(["purchase", "activate", "upgrade", "downgrade", "deactivate", "migrate"]);
 /** A signed webhook is only accepted inside this window, so a captured payload cannot be replayed. */
@@ -53,7 +54,10 @@ export function isTimestampFresh(
   if (!/^\d+$/.test(timestamp)) return false;
   const signedAt = Number(timestamp);
   if (!Number.isSafeInteger(signedAt)) return false;
-  return Math.abs(nowSeconds - signedAt) <= toleranceSeconds;
+  // AppSumo sends Unix milliseconds. Keep accepting seconds for older senders,
+  // but always enforce the same five-minute window after normalizing units.
+  const signedAtSeconds = signedAt >= 1_000_000_000_000 ? signedAt / 1000 : signedAt;
+  return Math.abs(nowSeconds - signedAtSeconds) <= toleranceSeconds;
 }
 
 function cookieValue(request: Request, name: string): string {
@@ -105,15 +109,17 @@ export async function handleWebhook(request: Request, env: Env): Promise<Respons
     warn("appsumo_missing_license_key", { event });
     return json({ error: "missing license_key" }, 400);
   }
-  if (isTest) {
-    if (!signed) warn("appsumo_unsigned_test_ping", { event });
-    return success(event);
-  }
-
+  // Exercise the real lifecycle for signed test events, while keeping their
+  // records and idempotency markers separate from customer licences.
+  const licenses = isTest ? {
+    get: (key: string) => env.LICENSES.get(`test:${key}`),
+    put: (key: string, value: string, options?: { expirationTtl?: number }) =>
+      env.LICENSES.put(`test:${key}`, value, options),
+  } : env.LICENSES;
   const key = idempotencyKey(licenseKey, event, typeof payload.created_at === "number" ? payload.created_at : 0);
-  if (!(await wasProcessed(env.LICENSES, key))) {
-    if (event !== "migrate") await applyEvent(env.LICENSES, payload);
-    await markProcessed(env.LICENSES, key);
+  if (!(await wasProcessed(licenses, key))) {
+    if (event !== "migrate") await applyEvent(licenses, payload);
+    await markProcessed(licenses, key);
     log("appsumo_webhook_applied", { event });
   } else {
     log("appsumo_webhook_replayed", { event });
@@ -124,10 +130,12 @@ export async function handleWebhook(request: Request, env: Env): Promise<Respons
 export async function handleOAuthStart(request: Request, env: Env): Promise<Response> {
   if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
   const state = crypto.randomUUID().replace(/-/g, "");
-  await env.LICENSES.put(`oauth_state:${state}`, "1", { expirationTtl: OAUTH_TTL_SECONDS });
+  const expires = Math.floor(Date.now() / 1000) + OAUTH_TTL_SECONDS;
+  const value = `${state}.${expires}`;
+  const signedState = `${value}.${await hmacHex(env.APPSUMO_API_KEY, value)}`;
   return new Response(JSON.stringify({ ok: true }), {
     status: 200,
-    headers: { "Content-Type": "application/json", "Cache-Control": "no-store", "Set-Cookie": stateCookie(state, OAUTH_TTL_SECONDS) },
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store", "Set-Cookie": stateCookie(signedState, OAUTH_TTL_SECONDS) },
   });
 }
 
@@ -136,19 +144,23 @@ export async function handleOAuth(request: Request, env: Env): Promise<Response>
   const code = url.searchParams.get("code");
   if (!code) return new Response("OK", { status: 200, headers: { "Content-Type": "text/plain" } });
 
-  // Only the browser that started the flow may complete it: a crafted
-  // `/api/appsumo/oauth?code=...` link cannot bind a licence to someone else.
+  // AppSumo buyers can arrive before visiting the tool. Ask them to confirm in
+  // our UI before starting the cookie-bound exchange; do not consume their code.
   const state = cookieValue(request, OAUTH_COOKIE);
-  const known = state ? await env.LICENSES.get(`oauth_state:${state}`) : null;
+  const [nonce, expires, signature] = state.split(".");
+  const known = /^[0-9a-f]{32}$/.test(nonce ?? "") && /^\d+$/.test(expires ?? "")
+    && Number(expires) > Math.floor(Date.now() / 1000)
+    && Number(expires) <= Math.floor(Date.now() / 1000) + OAUTH_TTL_SECONDS
+    && constantTimeEqual(await hmacHex(env.APPSUMO_API_KEY, `${nonce}.${expires}`), signature ?? "");
   if (!known) {
-    warn("appsumo_oauth_unbound_state", { has_cookie: Boolean(state) });
-    const response = new Response("Licence sign-in must start from the tool. Open unpackingtheworld.com and press Go to AppSumo.", {
-      status: 403,
-      headers: { "Content-Type": "text/plain; charset=utf-8", "Set-Cookie": stateCookie("", 0) },
+    const confirmation = new URL("/app#redeem", url.origin);
+    confirmation.searchParams.set("activate_code", code);
+    return new Response(null, {
+      status: 302,
+      headers: { Location: confirmation.toString(), "Cache-Control": "no-store", "Set-Cookie": stateCookie("", 0) },
     });
-    return response;
   }
-  await env.LICENSES.delete(`oauth_state:${state}`);
+
 
   try {
     const tokenResponse = await fetch("https://appsumo.com/openid/token/", {
@@ -180,7 +192,7 @@ export async function handleOAuth(request: Request, env: Env): Promise<Response>
     const clear = { "Set-Cookie": stateCookie("", 0) };
     const record = await getLicense(env.LICENSES, licenseData.license_key);
     if (!record || record.status !== "active") {
-      return new Response(null, { status: 302, headers: { ...clear, Location: new URL("/?error=inactive#redeem", url.origin).toString() } });
+      return new Response(null, { status: 302, headers: { ...clear, Location: new URL("/app?error=inactive#redeem", url.origin).toString() } });
     }
 
     const token = await signEntitlementToken(licenseData.license_key, env.TOKEN_PRIVATE_KEY);
@@ -189,7 +201,7 @@ export async function handleOAuth(request: Request, env: Env): Promise<Response>
     await env.LICENSES.put(`lid:${await licenseHash(licenseData.license_key)}`, licenseData.license_key);
     return new Response(null, {
       status: 302,
-      headers: { ...clear, Location: new URL(`/?code=${exchangeCode}#redeem`, url.origin).toString() },
+      headers: { ...clear, Location: new URL(`/app?code=${exchangeCode}#redeem`, url.origin).toString() },
     });
   } catch {
     warn("appsumo_exchange_failed", { stage: "oauth" });
@@ -214,7 +226,25 @@ export async function handleStatus(request: Request, env: Env): Promise<Response
   const token = typeof body?.token === "string" ? body.token : "";
   const payload = await verifyEntitlementToken(token, env.TOKEN_PUBLIC_KEY);
   if (!payload) return json({ active: false }, 200);
+  if (payload.source === "polar") return polarStatus(payload.lid, env);
+  if (payload.source === "review") {
+    const expires = Number(await env.LICENSES.get(`review_access:${payload.lid}`));
+    return json({ active: Number.isFinite(expires) && expires > Math.floor(Date.now() / 1000) });
+  }
   const licenseKey = await env.LICENSES.get(`lid:${payload.lid}`);
   const record = licenseKey ? await getLicense(env.LICENSES, licenseKey) : null;
   return json({ active: record?.status === "active" }, 200);
+}
+
+/** Private review access is independent of AppSumo customer license records. */
+export async function handleReviewAccess(request: Request, env: Env): Promise<Response> {
+  if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
+  const body = await request.json().catch(() => null) as { key?: string } | null;
+  if (typeof body?.key !== "string" || !/^[0-9a-f]{64}$/.test(body.key)) return json({ error: "invalid review access" }, 403);
+  const lid = await licenseHash(body.key);
+  const expires = Number(await env.LICENSES.get(`review_access:${lid}`));
+  const now = Math.floor(Date.now() / 1000);
+  if (!Number.isFinite(expires) || expires <= now) return json({ error: "review access expired" }, 403);
+  const token = await signEntitlementToken(body.key, env.TOKEN_PRIVATE_KEY, now, Math.min(7 * 86400, expires - now), "review");
+  return new Response(JSON.stringify({ token }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
 }

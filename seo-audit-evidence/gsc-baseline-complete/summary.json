@@ -1,0 +1,74 @@
+{
+  "three-month": {
+    "Queries": {
+      "rows": 86,
+      "clicks": 0,
+      "impressions": 262
+    },
+    "Pages": {
+      "rows": 45,
+      "clicks": 2,
+      "impressions": 568
+    },
+    "current_product_pages": [
+      [
+        "https://unpackingtheworld.com/",
+        "0",
+        "8",
+        "0%",
+        "3.3"
+      ]
+    ],
+    "Countries": {
+      "rows": 48,
+      "clicks": 2,
+      "impressions": 544
+    },
+    "Devices": {
+      "rows": 3,
+      "clicks": 2,
+      "impressions": 544
+    },
+    "Days": {
+      "rows": 92,
+      "clicks": 2,
+      "impressions": 544
+    }
+  },
+  "28-day": {
+    "Queries": {
+      "rows": 35,
+      "clicks": 0,
+      "impressions": 118
+    },
+    "Pages": {
+      "rows": 28,
+      "clicks": 1,
+      "impressions": 268
+    },
+    "current_product_pages": [
+      [
+        "https://unpackingtheworld.com/",
+        "0",
+        "2",
+        "0%",
+        "5.5"
+      ]
+    ],
+    "Countries": {
+      "rows": 38,
+      "clicks": 1,
+      "impressions": 267
+    },
+    "Devices": {
+      "rows": 3,
+      "clicks": 1,
+      "impressions": 267
+    },
+    "Days": {
+      "rows": 28,
+      "clicks": 1,
+      "impressions": 267
+    }
+  }
+}

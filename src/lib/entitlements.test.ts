@@ -1,7 +1,10 @@
+import { get } from "svelte/store";
 import assert from "node:assert/strict";
 import { beforeEach, test } from "node:test";
 import {
   GRACE_DAYS,
+  checkStatusOnline,
+  entitlementState,
   activateToken,
   configureEntitlements,
   deactivate,
@@ -119,4 +122,22 @@ test("deactivation removes Pro immediately", async () => {
   deactivate();
   assert.equal(isUnlocked("x509"), false);
   assert.equal(storage.getItem("utw-entitlement"), null);
+});
+
+test("status refresh reports success only for a confirmed active response", async t => {
+  const now = Date.now();
+  await activateToken(await signedToken(validPayload(now)), now);
+  let response = Response.json({ active: true });
+  t.mock.method(globalThis, "fetch", async () => response);
+  assert.equal(await checkStatusOnline(now + 1000), "active");
+  assert.equal(get(entitlementState).lastOnlineCheck, now + 1000);
+  response = Response.json({});
+  assert.equal(await checkStatusOnline(now + 2000), "unavailable");
+  assert.equal(get(entitlementState).lastOnlineCheck, now + 1000);
+  response = new Response("unavailable", { status: 503 });
+  assert.equal(await checkStatusOnline(now + 3000), "unavailable");
+  assert.equal(get(entitlementState).lastOnlineCheck, now + 1000);
+  response = Response.json({ active: false });
+  assert.equal(await checkStatusOnline(now + 4000), "inactive");
+  assert.equal(get(entitlementState).tier, "free");
 });

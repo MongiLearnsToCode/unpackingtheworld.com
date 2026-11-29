@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-11-29T17:49:37.915Z",
+  "method": "SHA-256 of served response body versus built file",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "match": true,
+      "sha256": "cceb63a4ae4b70555c424e7bc283b2d85500f9f831090384ba4d3016212c0efd"
+    },
+    {
+      "path": "/app",
+      "status": 200,
+      "match": true,
+      "sha256": "01873979c937422d431e67f92df5f8a5d5d4dd2753f7b23e7397d1700564ad2b"
+    },
+    {
+      "path": "/tools",
+      "status": 200,
+      "match": true,
+      "sha256": "674819431e815db12906aede4f3f22d402ba72f0064047db5fd5547b947aebcb"
+    },
+    {
+      "path": "/tools/jwt-decoder",
+      "status": 200,
+      "match": true,
+      "sha256": "4d0b0949b421e0f68f4aada38ff6ee75732db89c86f165f14d41feade48774d2"
+    },
+    {
+      "path": "/tools/base64-decoder",
+      "status": 200,
+      "match": true,
+      "sha256": "30c7b05e0a874e1b3195aef2ffcc0ffe464169ae6f718058d445e24b1e41b85c"
+    },
+    {
+      "path": "/tools/unix-timestamp-converter",
+      "status": 200,
+      "match": true,
+      "sha256": "7429e19cc19b0b31757c72420540ee282e0a73c76d3a0c60be4610bc56ae8399"
+    },
+    {
+      "path": "/tools/certificate-viewer",
+      "status": 200,
+      "match": true,
+      "sha256": "20d3c9e22924c51eeab9fc52a4c46b928519852e60dd141326577dd9dae18c5d"
+    },
+    {
+      "path": "/learn/jwt-decoding-vs-verification",
+      "status": 200,
+      "match": true,
+      "sha256": "7bd5ccb910c22d30bf5c61942c0f2c28e449adb295249d3671a52d581d0a7674"
+    },
+    {
+      "path": "/security",
+      "status": 200,
+      "match": true,
+      "sha256": "aaf6dd857951332720d3b8dba2e119f61e82de8a5b4e9096f541608b0e5ebfd7"
+    },
+    {
+      "path": "/company",
+      "status": 200,
+      "match": true,
+      "sha256": "8f8c440ea8092dc92cd8034f35f7700c100a9c3d14d47517987fbd57ec537277"
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "match": true,
+      "sha256": "daacba8c057910b0961d9f0028f6e2379e0d8e9f471b00fa198fa39552cca3cf"
+    },
+    {
+      "path": "/terms",
+      "status": 200,
+      "match": true,
+      "sha256": "9cceefedfa6bb4380198458cbaad5c96c19cd3553eb81209a5820332dcf86ad7"
+    },
+    {
+      "path": "/refunds",
+      "status": 200,
+      "match": true,
+      "sha256": "42635e43d47a91206246e9b6a8e80264b04c478f34fd36294b91f8fc9c805d51"
+    },
+    {
+      "path": "/assets/App-C1O37tca.js",
+      "status": 200,
+      "match": true,
+      "sha256": "20d2beeb06996f785add922ac7b44b177e8552687b2fabb713b723ab8dd92684"
+    },
+    {
+      "path": "/assets/PublicApp-6w7ksBx_.js",
+      "status": 200,
+      "match": true,
+      "sha256": "a0910548977ce8b22b3df3b8304cb861c4173d46112a4044ea4057c00e3c4eee"
+    },
+    {
+      "path": "/assets/announce-BO_5_QwQ.js",
+      "status": 200,
+      "match": true,
+      "sha256": "c495f0a2829ed61c0220fdb471a050efaa0be8a251d0d3ae5d2b01a2b2251ba0"
+    },
+    {
+      "path": "/assets/index-BlFJmMWe.css",
+      "status": 200,
+      "match": true,
+      "sha256": "3842e7183337b0ef2f40bba137e94603738d14dfa15771e776ada15d457a6515"
+    },
+    {
+      "path": "/assets/index-XLxaavAK.js",
+      "status": 200,
+      "match": true,
+      "sha256": "1ba0d468d9e2ab7213515e29c7f1b64893d57620a30e68c7347b2b48ef4ee78e"
+    },
+    {
+      "path": "/assets/sheet-presentation-Bm7XePGz.js",
+      "status": 200,
+      "match": true,
+      "sha256": "bb2a57d8a0457c70b70c4b72460ac59e8182f8e1155f38e51e68297b144d39da"
+    }
+  ]
+}

@@ -78,14 +78,23 @@ test("verifies HMAC signatures over timestamp and raw body", async () => {
   assert.equal(await verifyWebhookSignature(raw, "not-a-number", sign(raw, "not-a-number"), API_KEY), false);
 });
 
-test("test events get a success response without changing state", async () => {
+test("signed millisecond test events exercise an isolated lifecycle", async () => {
   const e = env();
   const payload = event({ test: true, license_key: "00000000-aaaa-1111-bbbb-abcdef012345" });
   const raw = JSON.stringify(payload);
-  const stamp = now();
+  const stamp = String(Date.now());
   const response = await handleWebhook(webhookRequest(payload, sign(raw, stamp), stamp), e);
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { event: "activate", success: true });
+  assert.equal(await e.LICENSES.get("license:00000000-aaaa-1111-bbbb-abcdef012345"), null);
+  const stored = await e.LICENSES.get("test:license:00000000-aaaa-1111-bbbb-abcdef012345");
+  assert.equal(JSON.parse(stored!).status, "active");
+  await handleWebhook(webhookRequest(payload, sign(raw, stamp), stamp), e);
+  assert.equal(JSON.parse((await e.LICENSES.get("test:license:00000000-aaaa-1111-bbbb-abcdef012345"))!).events.length, 1);
+  const deactivate = { ...payload, event: "deactivate", created_at: 1111111112 };
+  const response2 = await handleWebhook(webhookRequest(deactivate, sign(JSON.stringify(deactivate), stamp), stamp), e);
+  assert.equal(response2.status, 200);
+  assert.equal(JSON.parse((await e.LICENSES.get("test:license:00000000-aaaa-1111-bbbb-abcdef012345"))!).status, "deactivated");
   assert.equal(await e.LICENSES.get("license:00000000-aaaa-1111-bbbb-abcdef012345"), null);
 });
 
@@ -167,6 +176,9 @@ test("rejects a replayed payload outside the freshness window", async () => {
 
 test("freshness window accepts near-now and rejects non-numeric", () => {
   assert.equal(isTimestampFresh(String(Math.floor(Date.now() / 1000))), true);
+  assert.equal(isTimestampFresh(String(Date.now())), true);
+  assert.equal(isTimestampFresh(String(Date.now() - 600_000)), false);
+  assert.equal(isTimestampFresh(String(Date.now() + 600_000)), false);
   assert.equal(isTimestampFresh("not-a-number"), false);
   assert.equal(isTimestampFresh(""), false);
 });
@@ -185,16 +197,17 @@ test("an unsigned test ping cannot name a licence key", async () => {
   assert.equal(response.status, 401);
 });
 
-test("licence sign-in must start from this browser", async () => {
+test("direct AppSumo callbacks require browser confirmation before exchange", async () => {
   const e = env();
   const start = await handleOAuthStart(new Request("https://example.com/api/appsumo/start", { method: "POST" }), e);
   assert.equal(start.status, 200);
   const cookie = start.headers.get("Set-Cookie") ?? "";
   assert.match(cookie, /utw_oauth=[0-9a-f]{32}/);
   const state = cookie.match(/utw_oauth=([0-9a-f]{32})/)?.[1] ?? "";
-  assert.equal(await e.LICENSES.get(`oauth_state:${state}`), "1");
+  assert.match(cookie, /utw_oauth=[0-9a-f]{32}\.\d+\.[0-9a-f]{64}/);
 
   const bare = await handleOAuth(new Request("https://example.com/api/appsumo/oauth?code=abc"), e);
-  assert.equal(bare.status, 403);
-  assert.match(await bare.text(), /must start from the tool/);
+  assert.equal(bare.status, 302);
+  assert.equal(bare.headers.get("Location"), "https://example.com/app?activate_code=abc#redeem");
+  assert.equal(bare.headers.get("Cache-Control"), "no-store");
 });

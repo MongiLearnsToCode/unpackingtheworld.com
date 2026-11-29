@@ -15,14 +15,23 @@ function part(s: string): Record<string, unknown> | null {
 }
 
 function stamp(label: string, v: unknown, now: number, flags: Flag[], kind: "exp" | "nbf" | "iat") {
-  if (typeof v !== "number") return null;
-  const iso = new Date(v * 1000).toISOString();
+  if (v === undefined) return null;
+  if (typeof v !== "number" || !Number.isFinite(v)) {
+    flags.push({ severity: "warn", text: `${label}: expected a finite NumericDate number; timing not interpreted` });
+    return null;
+  }
+  const date = new Date(v * 1000);
+  if (!Number.isFinite(date.getTime())) {
+    flags.push({ severity: "warn", text: `${label}: outside the supported date range; timing not interpreted` });
+    return null;
+  }
+  const iso = date.toISOString();
   const rel = relativeTime(v, now);
   if (kind === "exp") {
     flags.push(
-      v * 1000 < now
+      v * 1000 <= now
         ? { severity: "bad", text: `Expired ${rel}` }
-        : { severity: "good", text: `Valid, expires ${rel}` },
+        : { severity: "good", text: `Expiry is in the future (${rel}); signature not verified` },
     );
   }
   if (kind === "nbf" && v * 1000 > now) {
@@ -67,7 +76,7 @@ export const jwt: Unpacker = {
       if (f) fields.push(f);
     }
     if (payload.exp === undefined) {
-      flags.push({ severity: "warn", text: "No exp claim: token never expires" });
+      flags.push({ severity: "warn", text: "No exp claim: no expiry declared" });
     }
     for (const k of ["iss", "sub", "aud"]) {
       if (payload[k] !== undefined) {
@@ -76,7 +85,7 @@ export const jwt: Unpacker = {
       }
     }
 
-    const headline = flags.find((f) => /^(Expired|Valid|Not valid)/.test(f.text))?.text;
+    const headline = flags.find((f) => /^(Expired|Expiry|Not valid)/.test(f.text))?.text;
     return {
       id: "jwt",
       label: "JWT",

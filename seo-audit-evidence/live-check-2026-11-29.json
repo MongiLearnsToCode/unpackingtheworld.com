@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-11-29T17:49:40.282Z",
+  "site": "https://unpackingtheworld.com",
+  "checks": [
+    {
+      "name": "/",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/"
+      }
+    },
+    {
+      "name": "/app",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/app"
+      }
+    },
+    {
+      "name": "/app.html?source=seo-monitor",
+      "pass": true,
+      "detail": {
+        "status": 301,
+        "location": "/app?source=seo-monitor"
+      }
+    },
+    {
+      "name": "/company",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/company"
+      }
+    },
+    {
+      "name": "/guides/seo-monitor-retired",
+      "pass": true,
+      "detail": {
+        "status": 410,
+        "location": null
+      }
+    },
+    {
+      "name": "/learn/jwt-decoding-vs-verification",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/learn/jwt-decoding-vs-verification"
+      }
+    },
+    {
+      "name": "/privacy",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/privacy"
+      }
+    },
+    {
+      "name": "/refunds",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/refunds"
+      }
+    },
+    {
+      "name": "/security",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/security"
+      }
+    },
+    {
+      "name": "/seo-monitor-unknown-route",
+      "pass": true,
+      "detail": {
+        "status": 404,
+        "location": null
+      }
+    },
+    {
+      "name": "/terms",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/terms"
+      }
+    },
+    {
+      "name": "/tools",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/tools"
+      }
+    },
+    {
+      "name": "/tools/base64-decoder",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/tools/base64-decoder"
+      }
+    },
+    {
+      "name": "/tools/certificate-viewer",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/tools/certificate-viewer"
+      }
+    },
+    {
+      "name": "/tools/jwt-decoder",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/tools/jwt-decoder"
+      }
+    },
+    {
+      "name": "/tools/unix-timestamp-converter",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://unpackingtheworld.com/tools/unix-timestamp-converter"
+      }
+    },
+    {
+      "name": "https://unpackingtheworld.sandiledlmn.workers.dev/tools?source=seo-monitor",
+      "pass": true,
+      "detail": {
+        "status": 308,
+        "location": "https://unpackingtheworld.com/tools?source=seo-monitor"
+      }
+    },
+    {
+      "name": "https://www.unpackingtheworld.com/tools?source=seo-monitor",
+      "pass": true,
+      "detail": {
+        "status": 308,
+        "location": "https://unpackingtheworld.com/tools?source=seo-monitor"
+      }
+    },
+    {
+      "name": "sitemap",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "urls": [
+          "https://unpackingtheworld.com/",
+          "https://unpackingtheworld.com/app",
+          "https://unpackingtheworld.com/tools",
+          "https://unpackingtheworld.com/tools/jwt-decoder",
+          "https://unpackingtheworld.com/tools/base64-decoder",
+          "https://unpackingtheworld.com/tools/unix-timestamp-converter",
+          "https://unpackingtheworld.com/tools/certificate-viewer",
+          "https://unpackingtheworld.com/learn/jwt-decoding-vs-verification",
+          "https://unpackingtheworld.com/security",
+          "https://unpackingtheworld.com/company",
+          "https://unpackingtheworld.com/privacy",
+          "https://unpackingtheworld.com/terms",
+          "https://unpackingtheworld.com/refunds"
+        ]
+      }
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "HTTP/content checks do not measure indexing, rankings, field CWV or answer-engine citation share."
+  ],
+  "reviews": [
+    "2026-12-29",
+    "2027-01-28",
+    "2027-02-27"
+  ]
+}

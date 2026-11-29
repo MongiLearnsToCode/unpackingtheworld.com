@@ -1,0 +1,384 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - link "Skip to main content" [ref=f6e6] [cursor=pointer]:
+        - /url: "#content"
+      - button "Show Bing tools" [ref=f6e7] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e8]: 
+      - img "white bwt logo microsoft bing webmaster" [ref=f6e10]
+    - generic [ref=f6e53]:
+      - button "Copilot" [ref=f6e54] [cursor=pointer]
+      - button "Notifications" [ref=f6e58] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e60]: 
+      - button "Help" [ref=f6e61] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e63]: 
+      - button "Feedback" [ref=f6e64] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e66]: 
+      - button "Settings" [ref=f6e67] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e69]: 
+      - button "Profile" [ref=f6e70] [cursor=pointer]
+  - generic [ref=f6e76]:
+    - generic [ref=f6e78]:
+      - button "Select website" [ref=f6e80] [cursor=pointer]:
+        - generic [ref=f6e81]:
+          - generic [ref=f6e82]:
+            - generic [aria-hidden] [ref=f6e83]: 
+            - generic [ref=f6e84]: unpackingtheworld.com/
+          - generic [aria-hidden] [ref=f6e86]: 
+      - navigation "Main menu" [ref=f6e87]:
+        - tree [ref=f6e88]:
+          - treeitem "Home" [ref=f6e90] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e91]: 
+            - text: Home
+          - treeitem "Search Performance" [ref=f6e93] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e94]: 
+            - text: Search Performance
+          - treeitem "AI Performance BETA" [ref=f6e96] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e97]: 
+            - text: AI Performance
+            - generic [ref=f6e98]: BETA
+          - treeitem "URL Inspection" [ref=f6e100] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e101]: 
+            - text: URL Inspection
+          - treeitem "Site Explorer" [ref=f6e103] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e104]: 
+            - text: Site Explorer
+          - treeitem "Sitemaps" [ref=f6e106] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e107]: 
+            - text: Sitemaps
+          - treeitem "IndexNow" [ref=f6e109] [cursor=pointer]
+          - treeitem "Backlinks" [ref=f6e115] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e116]: 
+            - text: Backlinks
+          - treeitem "Keyword Research" [ref=f6e118] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e119]: 
+            - text: Keyword Research
+          - treeitem "Recommendations" [ref=f6e121] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e122]: 
+            - text: Recommendations
+          - treeitem "Site Scan" [ref=f6e124] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e125]: 
+            - text: Site Scan
+          - treeitem "Configuration" [ref=f6e128] [cursor=pointer]:
+            - generic [ref=f6e130]:
+              - text: Configuration
+              - generic [aria-hidden] [ref=f6e131]: 
+          - treeitem "Tools & Enhancements" [ref=f6e134] [cursor=pointer]:
+            - generic [ref=f6e136]:
+              - text: Tools & Enhancements
+              - generic [aria-hidden] [ref=f6e137]: 
+          - treeitem "Security & Privacy" [ref=f6e140] [cursor=pointer]:
+            - generic [ref=f6e142]:
+              - text: Security & Privacy
+              - generic [aria-hidden] [ref=f6e143]: 
+          - treeitem "User management" [ref=f6e145] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e146]: 
+            - text: User management
+          - treeitem "Microsoft Clarity" [ref=f6e148] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e149]: 
+            - text: Microsoft Clarity
+    - main [ref=f6e150]:
+      - generic [ref=f6e151]:
+        - dialog [ref=f6e152]:
+          - img "Copilot" [ref=f6e153]
+          - generic [ref=f6e154]:
+            - heading "Discover Copilot in Bing Webmaster Tools, a whole new way to work" [level=2] [ref=f6e155]
+            - paragraph [ref=f6e156]: Explore new ways to work smarter and faster using the power of AI. Copilot in Bing Webmaster can help you get actionable insights about your website data, provides real time support, and more.
+            - generic [ref=f6e157]:
+              - button "Not now" [ref=f6e158] [cursor=pointer]
+              - button "Next" [ref=f6e159] [cursor=pointer]
+        - generic [ref=f6e160]:
+          - heading "Top Recommendations" [level=3] [ref=f6e161]
+          - generic [ref=f6e162]:
+            - generic [ref=f6e163] [cursor=pointer]:
+              - generic [ref=f6e164]:
+                - generic [aria-hidden] [ref=f6e165]: 
+                - generic [ref=f6e166]: Set up IndexNow and boost your site’s visibility in search engines within minutes.
+              - button "Investigate Set up IndexNow and boost your site’s visibility in search engines within minutes. issue. View affected pages and details in the recommendations section." [ref=f6e168]:
+                - generic [ref=f6e169]: Investigate
+            - generic [ref=f6e172] [cursor=pointer]:
+              - generic [ref=f6e173]:
+                - generic [aria-hidden] [ref=f6e174]: 
+                - generic [ref=f6e175]: Your site does not have enough inbound links from high quality domains.
+              - button "Investigate Your site does not have enough inbound links from high quality domains. issue. View affected pages and details in the recommendations section." [ref=f6e177]:
+                - generic [ref=f6e178]: Investigate
+            - generic [ref=f6e181] [cursor=pointer]:
+              - generic [ref=f6e182]:
+                - generic [aria-hidden] [ref=f6e183]: 
+                - generic [ref=f6e184]: Some URLs are not getting indexed due to robots NOINDEX meta tags.
+              - button "Investigate Some URLs are not getting indexed due to robots NOINDEX meta tags. issue. View affected pages and details in the recommendations section." [ref=f6e186]:
+                - generic [ref=f6e187]: Investigate
+        - heading "Reports" [level=3] [ref=f6e190]
+        - generic [ref=f6e193]:
+          - generic [ref=f6e194]:
+            - heading "Search Performance" [level=4] [ref=f6e195]
+            - link "View complete report" [ref=f6e196] [cursor=pointer]:
+              - /url: /webmasters/searchperf?siteUrl=https://unpackingtheworld.com/
+          - generic [ref=f6e197]:
+            - generic [ref=f6e198]:
+              - checkbox "Total Clicks" [checked] [ref=f6e199] [cursor=pointer]:
+                - generic [ref=f6e205]:
+                  - generic [ref=f6e206]: Total Clicks
+                  - button "Total Clicks info" [ref=f6e207]: 
+                - generic [ref=f6e208]: "0"
+              - checkbox "Total Impressions" [checked] [ref=f6e211] [cursor=pointer]:
+                - generic [ref=f6e217]:
+                  - generic [ref=f6e218]: Total Impressions
+                  - button "Total Impressions info" [ref=f6e219]: 
+                - generic [ref=f6e220]: "15"
+            - generic [ref=f6e223]:
+              - generic [ref=f6e224]:
+                - generic [ref=f6e225]: Clicks
+                - generic [ref=f6e226]: Impressions
+              - group "Line chart showing Clicks,Impressions from August 29, 2026 to November 28, 2026. Clicks:0,Impressions:15. Toggle checkboxes to show the selected options in chart" [ref=f6e228]:
+                - img "Line chart showing Clicks,Impressions from August 29, 2026 to November 28, 2026. Clicks:0,Impressions:15. Toggle checkboxes to show the selected options in chart" [ref=f6e229]:
+                  - img "Line chart showing Clicks,Impressions from August 29, 2026 to November 28, 2026. Clicks:0,Impressions:15. Toggle checkboxes to show the selected options in chart" [ref=f6e230]
+                - table [ref=f6e232]:
+                  - rowgroup [ref=f6e233]:
+                    - row [ref=f6e234]:
+                      - columnheader "Date" [ref=f6e235]
+                      - columnheader "October 14, 2026" [ref=f6e236]
+                      - columnheader "October 15, 2026" [ref=f6e237]
+                      - columnheader "October 16, 2026" [ref=f6e238]
+                      - columnheader "October 17, 2026" [ref=f6e239]
+                      - columnheader "October 18, 2026" [ref=f6e240]
+                      - columnheader "October 19, 2026" [ref=f6e241]
+                      - columnheader "October 20, 2026" [ref=f6e242]
+                      - columnheader "October 21, 2026" [ref=f6e243]
+                      - columnheader "October 22, 2026" [ref=f6e244]
+                      - columnheader "October 23, 2026" [ref=f6e245]
+                      - columnheader "October 24, 2026" [ref=f6e246]
+                      - columnheader "October 25, 2026" [ref=f6e247]
+                      - columnheader "October 26, 2026" [ref=f6e248]
+                      - columnheader "October 27, 2026" [ref=f6e249]
+                      - columnheader "October 28, 2026" [ref=f6e250]
+                      - columnheader "October 29, 2026" [ref=f6e251]
+                      - columnheader "October 30, 2026" [ref=f6e252]
+                      - columnheader "October 31, 2026" [ref=f6e253]
+                      - columnheader "November 01, 2026" [ref=f6e254]
+                      - columnheader "November 02, 2026" [ref=f6e255]
+                      - columnheader "November 03, 2026" [ref=f6e256]
+                      - columnheader "November 04, 2026" [ref=f6e257]
+                      - columnheader "November 05, 2026" [ref=f6e258]
+                      - columnheader "November 06, 2026" [ref=f6e259]
+                      - columnheader "November 07, 2026" [ref=f6e260]
+                      - columnheader "November 08, 2026" [ref=f6e261]
+                      - columnheader "November 09, 2026" [ref=f6e262]
+                      - columnheader "November 10, 2026" [ref=f6e263]
+                      - columnheader "November 11, 2026" [ref=f6e264]
+                      - columnheader "November 12, 2026" [ref=f6e265]
+                      - columnheader "November 13, 2026" [ref=f6e266]
+                      - columnheader "November 14, 2026" [ref=f6e267]
+                      - columnheader "November 15, 2026" [ref=f6e268]
+                      - columnheader "November 16, 2026" [ref=f6e269]
+                      - columnheader "November 17, 2026" [ref=f6e270]
+                      - columnheader "November 18, 2026" [ref=f6e271]
+                      - columnheader "November 19, 2026" [ref=f6e272]
+                      - columnheader "November 20, 2026" [ref=f6e273]
+                      - columnheader "November 21, 2026" [ref=f6e274]
+                      - columnheader "November 22, 2026" [ref=f6e275]
+                      - columnheader "November 23, 2026" [ref=f6e276]
+                      - columnheader "November 24, 2026" [ref=f6e277]
+                      - columnheader "November 25, 2026" [ref=f6e278]
+                      - columnheader "November 26, 2026" [ref=f6e279]
+                      - columnheader "November 27, 2026" [ref=f6e280]
+                  - rowgroup [ref=f6e281]:
+                    - row [ref=f6e282]:
+                      - cell "Total Clicks" [ref=f6e283]
+                      - cell "0" [ref=f6e284]
+                      - cell "0" [ref=f6e285]
+                      - cell "0" [ref=f6e286]
+                      - cell "0" [ref=f6e287]
+                      - cell "0" [ref=f6e288]
+                      - cell "0" [ref=f6e289]
+                      - cell "0" [ref=f6e290]
+                      - cell "0" [ref=f6e291]
+                      - cell "0" [ref=f6e292]
+                      - cell "0" [ref=f6e293]
+                      - cell "0" [ref=f6e294]
+                      - cell "0" [ref=f6e295]
+                      - cell "0" [ref=f6e296]
+                      - cell "0" [ref=f6e297]
+                      - cell "0" [ref=f6e298]
+                      - cell "0" [ref=f6e299]
+                      - cell "0" [ref=f6e300]
+                      - cell "0" [ref=f6e301]
+                      - cell "0" [ref=f6e302]
+                      - cell "0" [ref=f6e303]
+                      - cell "0" [ref=f6e304]
+                      - cell "0" [ref=f6e305]
+                      - cell "0" [ref=f6e306]
+                      - cell "0" [ref=f6e307]
+                      - cell "0" [ref=f6e308]
+                      - cell "0" [ref=f6e309]
+                      - cell "0" [ref=f6e310]
+                      - cell "0" [ref=f6e311]
+                      - cell "0" [ref=f6e312]
+                      - cell "0" [ref=f6e313]
+                      - cell "0" [ref=f6e314]
+                      - cell "0" [ref=f6e315]
+                      - cell "0" [ref=f6e316]
+                      - cell "0" [ref=f6e317]
+                      - cell "0" [ref=f6e318]
+                      - cell "0" [ref=f6e319]
+                      - cell "0" [ref=f6e320]
+                      - cell "0" [ref=f6e321]
+                      - cell "0" [ref=f6e322]
+                      - cell "0" [ref=f6e323]
+                      - cell "0" [ref=f6e324]
+                      - cell "0" [ref=f6e325]
+                      - cell "0" [ref=f6e326]
+                      - cell "0" [ref=f6e327]
+                      - cell "0" [ref=f6e328]
+                    - row [ref=f6e329]:
+                      - cell "Total Impressions" [ref=f6e330]
+                      - cell "0" [ref=f6e331]
+                      - cell "0" [ref=f6e332]
+                      - cell "0" [ref=f6e333]
+                      - cell "1" [ref=f6e334]
+                      - cell "0" [ref=f6e335]
+                      - cell "1" [ref=f6e336]
+                      - cell "0" [ref=f6e337]
+                      - cell "0" [ref=f6e338]
+                      - cell "0" [ref=f6e339]
+                      - cell "0" [ref=f6e340]
+                      - cell "0" [ref=f6e341]
+                      - cell "0" [ref=f6e342]
+                      - cell "1" [ref=f6e343]
+                      - cell "1" [ref=f6e344]
+                      - cell "2" [ref=f6e345]
+                      - cell "0" [ref=f6e346]
+                      - cell "0" [ref=f6e347]
+                      - cell "0" [ref=f6e348]
+                      - cell "0" [ref=f6e349]
+                      - cell "0" [ref=f6e350]
+                      - cell "0" [ref=f6e351]
+                      - cell "2" [ref=f6e352]
+                      - cell "0" [ref=f6e353]
+                      - cell "0" [ref=f6e354]
+                      - cell "0" [ref=f6e355]
+                      - cell "0" [ref=f6e356]
+                      - cell "0" [ref=f6e357]
+                      - cell "0" [ref=f6e358]
+                      - cell "3" [ref=f6e359]
+                      - cell "1" [ref=f6e360]
+                      - cell "1" [ref=f6e361]
+                      - cell "0" [ref=f6e362]
+                      - cell "0" [ref=f6e363]
+                      - cell "0" [ref=f6e364]
+                      - cell "0" [ref=f6e365]
+                      - cell "0" [ref=f6e366]
+                      - cell "0" [ref=f6e367]
+                      - cell "0" [ref=f6e368]
+                      - cell "0" [ref=f6e369]
+                      - cell "0" [ref=f6e370]
+                      - cell "2" [ref=f6e371]
+                      - cell "0" [ref=f6e372]
+                      - cell "0" [ref=f6e373]
+                      - cell "0" [ref=f6e374]
+                      - cell "0" [ref=f6e375]
+              - generic [ref=f6e376]:
+                - generic [ref=f6e377]: Clicks
+                - generic [ref=f6e382]: Impressions
+        - generic [ref=f6e387]:
+          - heading "Latest updates" [level=3] [ref=f6e388]
+          - generic [ref=f6e389]:
+            - button "Go to previous slide" [disabled] [ref=f6e390]:
+              - generic [aria-hidden] [ref=f6e392]: 
+            - button "Go to next slide" [ref=f6e393] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e395]: 
+        - status [ref=f6e396]: Slide 1 of 5
+        - generic [ref=f6e398]:
+          - generic [ref=f6e399]:
+            - group [ref=f6e400]:
+              - 'heading "Your content, your choice: clearer preferences for training and grounding" [level=4] [ref=f6e401]'
+              - generic [ref=f6e402]: ... Microsoft is expanding web publisher choice with independent preferences for training and grounding, building on a shared industry training preference – without changing eligibility for Bing search results.
+              - generic [ref=f6e403]:
+                - generic [aria-hidden] [ref=f6e406]: 
+                - 'link "Learn more - Your content, your choice: clearer preferences for training and grounding" [ref=f6e408] [cursor=pointer]':
+                  - /url: https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/
+                  - text: Learn more
+            - group [ref=f6e409]:
+              - heading "Similar Sites" [level=4] [ref=f6e410]
+              - generic [ref=f6e411]: ... Analyze your websites' backlink profile with up to two other sites backlinks. Also get data on number of referring domains and anchors to each of the selected site.
+              - generic [ref=f6e412]:
+                - generic [ref=f6e414]:
+                  - generic [aria-hidden] [ref=f6e415]: 
+                  - generic [ref=f6e416]: Bing Webmaster Tools
+                - link "Get started - Similar Sites" [ref=f6e418] [cursor=pointer]:
+                  - /url: /webmasters/backlinks?siteUrl=https://unpackingtheworld.com/&activePivot=similarSites
+                  - generic "Get started - Similar Sites" [ref=f6e419]: Get started
+          - generic [aria-hidden] [ref=f6e420]:
+            - group [ref=f6e421]:
+              - heading [level=4] [ref=f6e422]: Microsoft Clarity is Now Available!
+              - generic [ref=f6e423]: ... Find out how your users interact with your website. Access click & scroll heatmaps, session replays, and insights. It's easy to get started.
+              - generic [ref=f6e424]:
+                - generic [ref=f6e425]: Clarity
+                - link [ref=f6e427] [cursor=pointer]:
+                  - /url: /webmasters/clarity?siteUrl=https://unpackingtheworld.com/
+                  - generic [ref=f6e428]: Get started
+            - group [ref=f6e429]:
+              - heading [level=4] [ref=f6e430]: Are you a news site? Reach millions with Bing PubHub
+              - generic [ref=f6e431]: ... Expand your site traffic by distributing contents to Bing, Edge, Windows, Office & Dynamics. Start the submission now.
+              - generic [ref=f6e432]:
+                - generic [ref=f6e434]:
+                  - generic [aria-hidden] [ref=f6e435]: 
+                  - generic [ref=f6e436]: Bing Webmaster Tools
+                - link [ref=f6e438] [cursor=pointer]:
+                  - /url: /webmasters/pubhub?siteUrl=https://unpackingtheworld.com/&source=bwtcard
+                  - generic [ref=f6e439]: Get started
+          - generic [aria-hidden] [ref=f6e440]:
+            - group [ref=f6e441]:
+              - heading [level=4] [ref=f6e442]: Introducing AI Performance in Bing Webmaster Tools Public Preview
+              - generic [ref=f6e443]: ... Now in public preview, AI Performance in Bing Webmaster Tools shows when your site is cited in AI‑generated answers across Microsoft Copilot, AI‑generated summaries in Bing, and select partner integrations. See which URLs are referenced and how citation activity changes over time.
+              - generic [ref=f6e444]:
+                - generic [aria-hidden] [ref=f6e447]: 
+                - link [ref=f6e449] [cursor=pointer]:
+                  - /url: https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/
+                  - text: Learn more
+            - group [ref=f6e450]:
+              - heading [level=4] [ref=f6e451]: "Your choice: Turn AI answers on or off in Bing"
+              - generic [ref=f6e452]: ... When it comes to AI, we believe Bing users should have a choice in how they search. That's why Bing offers both AI-powered and traditional search experiences, including a browser extension that lets people easily turn off AI features in Bing.
+              - generic [ref=f6e453]:
+                - generic [aria-hidden] [ref=f6e456]: 
+                - link [ref=f6e458] [cursor=pointer]:
+                  - /url: https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing/
+                  - text: Learn more
+          - generic [aria-hidden] [ref=f6e459]:
+            - group [ref=f6e460]:
+              - heading [level=4] [ref=f6e461]: Monetize your site with Microsoft
+              - generic [ref=f6e462]: ... Microsoft is piloting a new website monetization product, offering a simple way for publishers of any size to earn more from their site. Serve beautiful ads that match the look and feel of your website.
+              - generic [ref=f6e463]:
+                - generic [ref=f6e465]:
+                  - generic [aria-hidden] [ref=f6e466]: 
+                  - generic [ref=f6e467]: Bing Team
+                - link [ref=f6e469] [cursor=pointer]:
+                  - /url: https://about.ads.microsoft.com/en-us/h/a/publishers
+                  - text: Learn more
+            - group [ref=f6e470]:
+              - heading [level=4] [ref=f6e471]: Robots.txt
+              - generic [ref=f6e472]: ... Robots.txt Tester helps Webmasters to analyze their robots.txt file and highlight the issues that would prevent them from getting optimally crawled by Bing and other robots
+              - generic [ref=f6e473]:
+                - generic [ref=f6e475]:
+                  - generic [aria-hidden] [ref=f6e476]: 
+                  - generic [ref=f6e477]: Bing Webmaster Tools
+                - link [ref=f6e479] [cursor=pointer]:
+                  - /url: /webmasters/robotstxttester?siteUrl=https://unpackingtheworld.com/
+                  - generic [ref=f6e480]: Get started
+          - generic [aria-hidden] [ref=f6e481]:
+            - group [ref=f6e482]:
+              - heading [level=4] [ref=f6e483]: Use your Bing indexed pages to dynamically create search ads
+              - generic [ref=f6e484]: ... Dynamic search ads provide a streamlined, low-touch way to make sure customers searching on the Microsoft Advertising Network find your products or services
+              - generic [ref=f6e485]:
+                - generic [ref=f6e486]: Microsoft Advertising
+                - link [ref=f6e488] [cursor=pointer]:
+                  - /url: https://about.ads.microsoft.com/en-us/solutions/ad-products/dynamic-search-ads?s_cid=en-us-acq-onemsft-src_webmastertools-sub_evgr-flx_dsabanner
+                  - text: Learn more
+            - group [ref=f6e489]:
+              - heading [level=4] [ref=f6e490]: Introducing Topics Portfolio (Beta) in AI Performance
+              - generic [ref=f6e491]: ... Bing Webmaster Tools introduces Topics Portfolio, a beta view of sites’ presence across thematic AI Search clusters. It combines portfolio-level context with query-level opportunities for planning growth.Each topic shows Topic Size, Sites Cited, and Queries, indicating demand, competition, and activity.Topic detail pages separate existing grounding queries from Opportunity Queries where other sites appear.AI-generated classifications and ecosystem metrics are approximate, so users should treat results as directional and provide feedback through built-in controls.
+              - generic [ref=f6e492]:
+                - generic [aria-hidden] [ref=f6e495]: 
+                - link [ref=f6e497] [cursor=pointer]:
+                  - /url: https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/
+                  - text: Learn more

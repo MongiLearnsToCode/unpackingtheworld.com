@@ -1,0 +1,285 @@
+{
+  "base": "http://localhost:8787",
+  "pageCount": 13,
+  "layoutChecks": 39,
+  "faq": "passed",
+  "legacyPrivacy": "passed",
+  "syntheticDecode": "passed",
+  "requestsStayLocal": true,
+  "errors": [],
+  "checks": [
+    {
+      "path": "/",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Private JWT & Data Decoder Tools | unpacking_the_world"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Private JWT & Data Decoder Tools | unpacking_the_world"
+    },
+    {
+      "path": "/",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Private JWT & Data Decoder Tools | unpacking_the_world"
+    },
+    {
+      "path": "/app",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Developer Decoder Workspace | unpacking_the_world"
+    },
+    {
+      "path": "/app",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Developer Decoder Workspace | unpacking_the_world"
+    },
+    {
+      "path": "/app",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Developer Decoder Workspace | unpacking_the_world"
+    },
+    {
+      "path": "/tools",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Private developer tools: JWT, Base64 & more | unpacking_the_world"
+    },
+    {
+      "path": "/tools",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Private developer tools: JWT, Base64 & more | unpacking_the_world"
+    },
+    {
+      "path": "/tools",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Private developer tools: JWT, Base64 & more | unpacking_the_world"
+    },
+    {
+      "path": "/tools/jwt-decoder",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Private JWT decoder \u2014 read claims locally | unpacking_the_world"
+    },
+    {
+      "path": "/tools/jwt-decoder",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Private JWT decoder \u2014 read claims locally | unpacking_the_world"
+    },
+    {
+      "path": "/tools/jwt-decoder",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Private JWT decoder \u2014 read claims locally | unpacking_the_world"
+    },
+    {
+      "path": "/tools/base64-decoder",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Base64 & Base64url decoder \u2014 local and free | unpacking_the_world"
+    },
+    {
+      "path": "/tools/base64-decoder",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Base64 & Base64url decoder \u2014 local and free | unpacking_the_world"
+    },
+    {
+      "path": "/tools/base64-decoder",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Base64 & Base64url decoder \u2014 local and free | unpacking_the_world"
+    },
+    {
+      "path": "/tools/unix-timestamp-converter",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Unix timestamp converter \u2014 seconds & milliseconds | unpacking_the_world"
+    },
+    {
+      "path": "/tools/unix-timestamp-converter",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Unix timestamp converter \u2014 seconds & milliseconds | unpacking_the_world"
+    },
+    {
+      "path": "/tools/unix-timestamp-converter",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Unix timestamp converter \u2014 seconds & milliseconds | unpacking_the_world"
+    },
+    {
+      "path": "/tools/certificate-viewer",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Local X.509 certificate viewer \u2014 Pro | unpacking_the_world"
+    },
+    {
+      "path": "/tools/certificate-viewer",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Local X.509 certificate viewer \u2014 Pro | unpacking_the_world"
+    },
+    {
+      "path": "/tools/certificate-viewer",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Local X.509 certificate viewer \u2014 Pro | unpacking_the_world"
+    },
+    {
+      "path": "/learn/jwt-decoding-vs-verification",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "JWT decoding vs verification: what is trusted? | unpacking_the_world"
+    },
+    {
+      "path": "/learn/jwt-decoding-vs-verification",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "JWT decoding vs verification: what is trusted? | unpacking_the_world"
+    },
+    {
+      "path": "/learn/jwt-decoding-vs-verification",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "JWT decoding vs verification: what is trusted? | unpacking_the_world"
+    },
+    {
+      "path": "/security",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Security & privacy \u2014 how local decoding works | unpacking_the_world"
+    },
+    {
+      "path": "/security",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Security & privacy \u2014 how local decoding works | unpacking_the_world"
+    },
+    {
+      "path": "/security",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Security & privacy \u2014 how local decoding works | unpacking_the_world"
+    },
+    {
+      "path": "/company",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "About the developer tool & its maintainer | unpacking_the_world"
+    },
+    {
+      "path": "/company",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "About the developer tool & its maintainer | unpacking_the_world"
+    },
+    {
+      "path": "/company",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "About the developer tool & its maintainer | unpacking_the_world"
+    },
+    {
+      "path": "/privacy",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Privacy \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/privacy",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Privacy \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/privacy",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Privacy \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/terms",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Terms \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/terms",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Terms \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/terms",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Terms \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/refunds",
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "title": "Refunds \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/refunds",
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "title": "Refunds \u2014 local developer tools | unpacking_the_world"
+    },
+    {
+      "path": "/refunds",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "h1": 1,
+      "title": "Refunds \u2014 local developer tools | unpacking_the_world"
+    }
+  ]
+}

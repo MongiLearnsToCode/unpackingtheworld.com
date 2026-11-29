@@ -95,9 +95,9 @@
   {:else}
     <div class="history-strip muted small">
       {#if access.archive}
-        Local history is Pro · <a class="link" href="#redeem">Unlock Pro</a>
+        Local history is Pro · <a class="link" href="#pro">Unlock Pro</a>
       {:else}
-        Archive peeker and local history are Pro · <a class="link" href="#redeem">Unlock Pro</a>
+        Archive peeker and local history are Pro · <a class="link" href="#pro">Unlock Pro</a>
       {/if}
     </div>
   {/if}

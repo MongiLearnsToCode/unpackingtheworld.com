@@ -1,0 +1,167 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - link "Skip to main content" [ref=f6e819] [cursor=pointer]:
+        - /url: "#content"
+      - button "Show Bing tools" [ref=f6e820] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e8]: 
+      - img "white bwt logo microsoft bing webmaster" [ref=f6e821]
+    - generic [ref=f6e53]:
+      - button "Copilot" [ref=f6e822] [cursor=pointer]
+      - button "Notifications" [ref=f6e823] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e60]: 
+      - button "Help" [ref=f6e824] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e63]: 
+      - button "Feedback" [ref=f6e825] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e66]: 
+      - button "Settings" [ref=f6e826] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e69]: 
+      - button "Profile" [ref=f6e827] [cursor=pointer]
+  - generic [ref=f6e76]:
+    - generic [ref=f6e78]:
+      - button "Select website" [ref=f6e828] [cursor=pointer]:
+        - generic [ref=f6e81]:
+          - generic [ref=f6e82]:
+            - generic [aria-hidden] [ref=f6e83]: 
+            - generic [ref=f6e84]: unpackingtheworld.com/
+          - generic [aria-hidden] [ref=f6e86]: 
+      - navigation "Main menu" [ref=f6e829]:
+        - tree [ref=f6e88]:
+          - treeitem "Home" [ref=f6e830] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e831]: 
+            - text: Home
+          - treeitem "Search Performance" [ref=f6e832] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e833]: 
+            - text: Search Performance
+          - treeitem "AI Performance BETA" [ref=f6e834] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e835]: 
+            - text: AI Performance
+            - generic [ref=f6e98]: BETA
+          - treeitem "URL Inspection" [ref=f6e836] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e837]: 
+            - text: URL Inspection
+          - treeitem "Site Explorer" [ref=f6e838] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e839]: 
+            - text: Site Explorer
+          - treeitem "Sitemaps" [ref=f6e840] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e841]: 
+            - text: Sitemaps
+          - treeitem "IndexNow" [ref=f6e842] [cursor=pointer]
+          - treeitem "Backlinks" [ref=f6e847] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e848]: 
+            - text: Backlinks
+          - treeitem "Keyword Research" [ref=f6e849] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e850]: 
+            - text: Keyword Research
+          - treeitem "Recommendations" [ref=f6e851] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e852]: 
+            - text: Recommendations
+          - treeitem "Site Scan" [ref=f6e853] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e854]: 
+            - text: Site Scan
+          - treeitem "Configuration" [ref=f6e855] [cursor=pointer]:
+            - generic [ref=f6e130]:
+              - text: Configuration
+              - generic [aria-hidden] [ref=f6e131]: 
+          - treeitem "Tools & Enhancements" [ref=f6e856] [cursor=pointer]:
+            - generic [ref=f6e136]:
+              - text: Tools & Enhancements
+              - generic [aria-hidden] [ref=f6e137]: 
+          - treeitem "Security & Privacy" [ref=f6e857] [cursor=pointer]:
+            - generic [ref=f6e142]:
+              - text: Security & Privacy
+              - generic [aria-hidden] [ref=f6e143]: 
+          - treeitem "User management" [ref=f6e858] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e859]: 
+            - text: User management
+          - treeitem "Microsoft Clarity" [ref=f6e860] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e861]: 
+            - text: Microsoft Clarity
+    - main [ref=f6e150]:
+      - generic [ref=f6e515]:
+        - heading "Sitemaps" [level=2] [ref=f6e862]
+        - button "Submit sitemap" [ref=f6e863] [cursor=pointer]
+      - generic [ref=f6e522]:
+        - generic [ref=f6e523]:
+          - generic [ref=f6e864]:
+            - heading "Known sitemaps" [level=4] [ref=f6e866]
+            - generic [ref=f6e867]: "1"
+          - generic [ref=f6e868]:
+            - heading "Sitemaps with errors" [level=4] [ref=f6e870]
+            - generic [ref=f6e871]: "0"
+          - generic [ref=f6e872]:
+            - heading "Sitemaps with warnings" [level=4] [ref=f6e874]
+            - generic [ref=f6e875]: "0"
+          - generic [ref=f6e876]:
+            - heading "Total URLs discovered" [level=4] [ref=f6e878]
+            - generic [ref=f6e879]: "2"
+        - heading "Sitemap details" [level=3] [ref=f6e880]
+        - generic [ref=f6e545]:
+          - generic [ref=f6e546]:
+            - combobox [ref=f6e548]:
+              - generic [ref=f6e550] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f6e551]: 
+                - generic [ref=f6e552]: Type:All
+              - generic [aria-hidden] [ref=f6e554] [cursor=pointer]: 
+            - combobox [ref=f6e556]:
+              - generic [ref=f6e558] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f6e559]: 
+                - generic [ref=f6e560]: Status:All
+              - generic [aria-hidden] [ref=f6e562] [cursor=pointer]: 
+          - button "Download all" [ref=f6e881] [cursor=pointer]:
+            - generic [ref=f6e566]:
+              - generic [ref=f6e567]: Download all
+              - generic [aria-hidden] [ref=f6e568]: 
+        - generic [ref=f6e569]:
+          - grid "Sitemap details" [ref=f6e886]:
+            - row "select all items Sitemap URL, sortable Last submit, sortable Last crawl, sortable Status, sortable URLs discovered, sortable, sorted descending order Action" [ref=f6e887]:
+              - columnheader "select all items" [ref=f6e888]:
+                - checkbox "select all items" [ref=f6e890]:
+                  - generic [aria-hidden] [ref=f6e891]: 
+              - generic [aria-hidden] [ref=f6e892]: select all items
+              - columnheader [ref=f6e893] [cursor=pointer]:
+                - button "Sitemap URL, sortable" [ref=f6e895]:
+                  - generic [ref=f6e896]: Sitemap URL
+              - columnheader [ref=f6e897] [cursor=pointer]:
+                - button "Last submit, sortable" [ref=f6e899]:
+                  - generic [ref=f6e900]: Last submit
+              - columnheader [ref=f6e901] [cursor=pointer]:
+                - button "Last crawl, sortable" [ref=f6e903]:
+                  - generic [ref=f6e904]: Last crawl
+              - columnheader [ref=f6e905] [cursor=pointer]:
+                - button "Status, sortable" [ref=f6e907]:
+                  - generic [ref=f6e908]: Status
+              - columnheader [ref=f6e909] [cursor=pointer]:
+                - button "URLs discovered, sortable, sorted descending order" [ref=f6e911]:
+                  - generic [ref=f6e912]: URLs discovered
+                  - generic [aria-hidden] [ref=f6e913]: 
+              - columnheader "Action" [ref=f6e914]
+            - row [ref=f6e919]:
+              - gridcell [ref=f6e920]:
+                - checkbox "select item" [ref=f6e921]:
+                  - generic [aria-hidden] [ref=f6e922]: 
+              - generic [ref=f6e923] [cursor=pointer]:
+                - gridcell "https://unpackingtheworld.com/sitemap.xml Sitemap URL actions" [ref=f6e924]:
+                  - generic [ref=f6e925]:
+                    - generic [ref=f6e926]: https://unpackingtheworld.com/sitemap.xml
+                    - generic [ref=f6e927]: Sitemap
+                    - group "URL actions" [ref=f6e928]:
+                      - button "Copy" [ref=f6e929]:
+                        - generic [aria-hidden] [ref=f6e931]: 
+                      - button "Open in new tab" [ref=f6e932]:
+                        - generic [aria-hidden] [ref=f6e934]: 
+                - gridcell "11/29/2026 Submitted" [ref=f6e935]:
+                  - generic [ref=f6e936]: 11/29/2026
+                  - generic [ref=f6e937]: Submitted
+                - gridcell "6/22/2026" [ref=f6e938]
+                - gridcell "Processing" [ref=f6e940]
+                - gridcell "2" [ref=f6e942]
+                - gridcell [ref=f6e944]:
+                  - button "More" [ref=f6e945]:
+                    - generic [aria-hidden] [ref=f6e947]: 
+          - navigation [ref=f6e636]:
+            - generic [ref=f6e637]: 1 row
+        - alert [ref=f6e948]:
+          - paragraph [ref=f6e951]: "Success: https://unpackingtheworld.com/sitemap.xml is successfully submitted for processing."
+          - button "Close" [ref=f6e953] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e955]: 

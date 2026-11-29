@@ -1,0 +1,14 @@
+[
+  {
+    "mutation": "wrong-canonical",
+    "rejected": true
+  },
+  {
+    "mutation": "missing-body",
+    "rejected": true
+  },
+  {
+    "mutation": "sitemap-drift",
+    "rejected": true
+  }
+]

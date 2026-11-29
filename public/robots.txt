@@ -1,20 +1,23 @@
-# unpacking_the_world — a browser-only decoder. Everything is public and
-# crawlable; there is no user content and no login wall.
+# Public documents are crawlable. Input is processed locally, not published.
 User-agent: *
 Allow: /
 
-# AI answer engines and training crawlers are deliberately allowed: the tool's
-# whole value is being discoverable when someone asks "how do I decode a JWT".
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
+# Search discovery and model training are independent permissions.
+# OAI-SearchBot is allowed by the wildcard as well as this explicit rule.
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: PerplexityBot
+Allow: /
+
+# Training crawler permissions; these do not determine Google Search eligibility.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Google-Extended

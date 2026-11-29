@@ -1,0 +1,13 @@
+{
+  "deployedAt": "2026-11-29T17:49:57.699462+00:00",
+  "version": "d7713e8f-962a-46de-9bd8-dda778b8f670",
+  "previousVersion": "52ec457a-852d-475b-af82-af20322b83f3",
+  "site": "https://unpackingtheworld.com",
+  "typeChecks": "zero errors/warnings",
+  "testsPassed": 160,
+  "build": "passed including SEO output checks",
+  "liveChecksPassed": 19,
+  "servedBuildParityPassed": 19,
+  "scope": "Current application build and Worker configuration",
+  "gitCommitCreated": false
+}

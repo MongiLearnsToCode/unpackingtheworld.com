@@ -1,0 +1,198 @@
+- generic [ref=f16e2]:
+  - banner [ref=f16e4]:
+    - generic [ref=f16e5]:
+      - generic [ref=f16e6]:
+        - button "Main menu" [ref=f16e7] [cursor=pointer]
+        - link "Google Search Console" [ref=f16e12] [cursor=pointer]:
+          - /url: ./search-console?resource_id=sc-domain%3Aunpackingtheworld.com
+      - generic [ref=f16e14]:
+        - search [ref=f16e16]:
+          - generic [ref=f16e22]:
+            - textbox [disabled] [aria-hidden] [ref=f16e23]: Inspect any URL in 'unpackingtheworld.com'
+            - combobox "Inspect any URL in unpackingtheworld.com" [ref=f16e24]
+          - button "Search" [ref=f16e25] [cursor=pointer]
+        - generic [ref=f16e29]:
+          - generic [ref=f16e31]:
+            - generic [ref=f16e33]:
+              - button "Help" [ref=f16e34] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f16e36]: help_outline
+              - tooltip [aria-hidden] [ref=f16e38]: Help
+            - generic [ref=f16e40]:
+              - button "User settings" [ref=f16e41] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f16e43]: manage_accounts
+              - tooltip [aria-hidden] [ref=f16e45]: User settings
+          - generic [ref=f16e49]:
+            - button "Messages" [ref=f16e50] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f16e52]: notifications
+            - tooltip [aria-hidden] [ref=f16e54]: Messages
+      - generic [ref=f16e56]:
+        - button "Google apps" [ref=f16e60] [cursor=pointer]
+        - 'button "Google Account (identity omitted)
+  - dialog "navigational drawer" [ref=f16e72]:
+    - navigation "Primary" [ref=f16e75]:
+      - button "Search property" [ref=f16e79] [cursor=pointer]:
+        - img "favicon" [ref=f16e81]
+        - combobox "unpackingtheworld.com" [ref=f16e89]
+        - generic [aria-hidden] [ref=f16e90]: 
+      - generic [ref=f16e91]:
+        - generic [ref=f16e92]:
+          - generic [ref=f16e93]:
+            - link "Overview" [ref=f16e95] [cursor=pointer]:
+              - /url: ./search-console?resource_id=sc-domain%3Aunpackingtheworld.com
+              - generic [aria-hidden] [ref=f16e97]: home
+            - link "Insights" [ref=f16e102] [cursor=pointer]:
+              - /url: ./search-console/performance/insights?resource_id=sc-domain%3Aunpackingtheworld.com
+              - generic [aria-hidden] [ref=f16e104]: lightbulb_2
+            - generic [ref=f16e110]:
+              - generic [ref=f16e112]:
+                - link "Performance" [ref=f16e115] [cursor=pointer]:
+                  - /url: ./search-console/performance/search-analytics?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=f16e117]: trending_up
+                - button "Performance report section" [expanded] [ref=f16e121] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f16e123]: keyboard_arrow_up
+              - link "Generative AI on Search results" [ref=f16e129] [cursor=pointer]:
+                - /url: ./search-console/performance/search-analytics/ai?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=f16e131]: trending_up
+                - generic [ref=f16e132]: Generative AI
+            - button "URL inspection" [ref=f16e136] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f16e138]: search
+          - generic [ref=f16e144]:
+            - generic [ref=f16e146]:
+              - generic [ref=f16e147]: Indexing
+              - button "Indexing report section" [expanded] [ref=f16e151] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f16e153]: keyboard_arrow_up
+            - generic [ref=f16e157]:
+              - link "Pages" [ref=f16e159] [cursor=pointer]:
+                - /url: ./search-console/index?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=f16e161]: file_copy
+              - link "Sitemaps" [ref=f16e166] [cursor=pointer]:
+                - /url: ./search-console/sitemaps?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=f16e168]: account_tree
+              - link "Removals" [ref=f16e173] [cursor=pointer]:
+                - /url: ./search-console/removals?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=f16e175]: visibility_off
+          - generic [ref=f16e181]:
+            - generic [ref=f16e183]:
+              - generic [ref=f16e184]: Experience
+              - button "Experience report section" [expanded] [ref=f16e188] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f16e190]: keyboard_arrow_up
+            - generic [ref=f16e194]:
+              - link "Core web vitals" [ref=f16e196] [cursor=pointer]:
+                - /url: ./search-console/core-web-vitals?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=f16e198]: speed
+              - link "HTTPS" [ref=f16e203] [cursor=pointer]:
+                - /url: ./search-console/https?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=f16e205]: lock
+          - generic [ref=f16e211]:
+            - generic [ref=f16e213]:
+              - generic [ref=f16e214]: Enhancements
+              - button "Enhancements report section" [expanded] [ref=f16e218] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f16e220]: keyboard_arrow_up
+            - link "Breadcrumbs" [ref=f16e226] [cursor=pointer]:
+              - /url: ./search-console/r/breadcrumbs?resource_id=sc-domain%3Aunpackingtheworld.com
+              - generic [aria-hidden] [ref=f16e228]: layers
+          - generic [ref=f16e236]:
+            - generic [ref=f16e237]: Security & Manual Actions
+            - button "Security & Manual Actions report section" [ref=f16e241] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f16e243]: keyboard_arrow_down
+          - generic [ref=f16e244]:
+            - link "Links report" [ref=f16e246] [cursor=pointer]:
+              - /url: ./search-console/links?resource_id=sc-domain%3Aunpackingtheworld.com
+              - generic [aria-hidden] [ref=f16e248]: link_2
+              - generic [ref=f16e249]: Links
+            - link "Achievements" [ref=f16e253] [cursor=pointer]:
+              - /url: ./search-console/achievements?resource_id=sc-domain%3Aunpackingtheworld.com
+              - generic [aria-hidden] [ref=f16e255]: trophy
+            - link "Settings" [ref=f16e260] [cursor=pointer]:
+              - /url: ./search-console/settings?resource_id=sc-domain%3Aunpackingtheworld.com
+              - generic [aria-hidden] [ref=f16e262]: settings
+        - generic [ref=f16e266]:
+          - generic [ref=f16e268]:
+            - button "Submit feedback" [ref=f16e270] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f16e272]: feedback
+            - button "About Search Console" [ref=f16e277] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f16e279]: info
+          - generic [ref=f16e285]:
+            - link "Privacy" [ref=f16e286] [cursor=pointer]:
+              - /url: https://myaccount.google.com/privacypolicy?hl=en-GB
+            - link "Terms" [ref=f16e287] [cursor=pointer]:
+              - /url: https://myaccount.google.com/termsofservice?hl=en-GB
+  - generic [ref=f16e290]:
+    - generic [ref=f16e291]: https://unpackingtheworld.com/app
+    - generic [ref=f16e299]:
+      - generic [ref=f16e301]:
+        - navigation "Breadcrumbs" [ref=f16e303]:
+          - heading "URL Inspection" [level=1] [ref=f16e306]
+        - button "Test live URL" [ref=f16e311] [cursor=pointer]
+      - main [ref=f16e316]:
+        - generic [ref=f16e317]:
+          - generic [ref=f16e319]:
+            - generic [ref=f16e320]:
+              - generic [aria-hidden] [ref=f16e321]: info
+              - generic [ref=f16e322]:
+                - generic [ref=f16e323]: URL is not on Google
+                - generic [ref=f16e324]:
+                  - text: This page is not indexed. Pages that aren't indexed can't be served on Google. See the details below to learn why it wasn't indexed.
+                  - link "Learn more" [ref=f16e326] [cursor=pointer]:
+                    - /url: https://support.google.com/webmasters/answer/9012289#url_not_on_google
+            - generic [ref=f16e328]:
+              - button "View crawled page" [disabled] [ref=f16e332]
+              - generic [ref=f16e338]:
+                - generic [ref=f16e339]: Page changed?
+                - button "Request indexingRequest again" [ref=f16e342] [cursor=pointer]:
+                  - generic [ref=f16e344]: Request indexing
+          - generic [ref=f16e353]:
+            - 'button "Page indexing Page is not indexed: Discovered – currently not indexed" [expanded] [ref=f16e354] [cursor=pointer]':
+              - generic [ref=f16e355]:
+                - generic [ref=f16e357]:
+                  - generic [aria-hidden] [ref=f16e359]: info
+                  - generic [ref=f16e360]:
+                    - generic [ref=f16e361]: Page indexing
+                    - generic [ref=f16e362]: "Page is not indexed: Discovered – currently not indexed"
+                - generic [aria-hidden] [ref=f16e365]: 
+            - generic [ref=f16e369]:
+              - generic [ref=f16e370]:
+                - generic [ref=f16e371]:
+                  - generic [ref=f16e372]: Discovery
+                  - generic [ref=f16e373]:
+                    - generic [ref=f16e374]: Sitemaps
+                    - generic [ref=f16e375]: https://unpackingtheworld.com/sitemap.xml
+                  - generic [ref=f16e378]:
+                    - generic [ref=f16e379]: Referring page
+                    - generic [ref=f16e380]: None detected
+                - generic [ref=f16e382]:
+                  - generic [ref=f16e383]: Crawl
+                  - generic [ref=f16e384]:
+                    - generic [ref=f16e385]: Last crawl
+                    - generic [ref=f16e386]: N/A
+                  - generic [ref=f16e388]:
+                    - generic [ref=f16e389]: Crawled as
+                    - generic [ref=f16e390]: N/A
+                  - generic [ref=f16e392]:
+                    - generic [ref=f16e393]: Crawl allowed?
+                    - generic [ref=f16e394]: N/A
+                  - generic [ref=f16e396]:
+                    - generic [ref=f16e397]: Page fetch
+                    - generic [ref=f16e398]: N/A
+                  - generic [ref=f16e400]:
+                    - generic [ref=f16e401]: Indexing allowed?
+                    - generic [ref=f16e402]: N/A
+                - generic [ref=f16e404]:
+                  - generic [ref=f16e405]: Indexing
+                  - generic [ref=f16e406]:
+                    - generic [ref=f16e407]: User-declared canonical
+                    - generic [ref=f16e408]: N/A
+                  - generic [ref=f16e410]:
+                    - generic [ref=f16e412]:
+                      - generic [ref=f16e413]: Google-selected canonical
+                      - button "null" [ref=f16e416] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f16e417]: 
+                    - generic [ref=f16e418]: N/A
+              - generic [ref=f16e420]:
+                - link "Link to more extensive documentation" [ref=f16e423] [cursor=pointer]:
+                  - /url: https://support.google.com/webmasters/answer/7440203#discovered__unclear_status
+                  - generic [ref=f16e425]: Learn More
+                - link "open report" [ref=f16e430] [cursor=pointer]:
+                  - /url: ./search-console/index/drilldown?resource_id=sc-domain%3Aunpackingtheworld.com&item_key=CAMYFiAC
+          - generic [ref=f16e436]: Enhancements and experience
+          - generic [ref=f16e437]: Only indexed URLs can have enhancements

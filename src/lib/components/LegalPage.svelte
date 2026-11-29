@@ -25,6 +25,6 @@
       {/if}
     </section>
   {/each}
-  <p class="muted small">Questions about licensing? Check the <a class="link" href="#faq">FAQ</a> or contact AppSumo support for purchase issues.</p>
+  <p class="muted small">Questions about licensing? Check the <a class="link" href="#faq">FAQ</a> or contact support@unpackingtheworld.com for Polar purchases and activation. AppSumo handles refunds for AppSumo purchases.</p>
   <a class="link" href="#top">Back to the tool</a>
 </article>

@@ -1,0 +1,5 @@
+# CSVs use repository line endings; calendar and HTTP captures retain their bytes.
+*.csv text eol=lf
+*.ics -text whitespace=cr-at-eol
+seo-audit-evidence/*.headers.txt -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+seo-audit-evidence/*.body -text whitespace=-blank-at-eol,-blank-at-eof

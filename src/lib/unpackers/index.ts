@@ -1,3 +1,4 @@
+import { FORMAT_IDS } from "../format-catalog.ts";
 import { base64 } from "./base64.ts";
 import { cron } from "./cron.ts";
 import { headers } from "./headers.ts";
@@ -14,7 +15,8 @@ import { x509 } from "./x509.ts";
 
 export * from "./types.ts";
 
-export const unpackers: Unpacker[] = [jwt, url, base64, pem, x509, htmlEntities, timestamp, uuid, cron, useragent, headers];
+const registry = { jwt, url, base64, pem, x509, htmlEntities, timestamp, uuid, cron, useragent, headers };
+export const unpackers: Unpacker[] = FORMAT_IDS.map(id => registry[id]);
 
 export interface Detection {
   unpacker: Unpacker;

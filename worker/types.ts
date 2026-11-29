@@ -1,6 +1,11 @@
 import type { KVNamespace } from "@cloudflare/workers-types";
 
 export interface Env {
+  POLAR_ACCESS_TOKEN?: string;
+  POLAR_ORGANIZATION_ID?: string;
+  POLAR_BENEFIT_ID?: string;
+  POLAR_CHECKOUT_URL?: string;
+  POLAR_PORTAL_URL?: string;
   LICENSES: KVNamespace;
   APPSUMO_API_KEY: string;
   APPSUMO_CLIENT_ID: string;

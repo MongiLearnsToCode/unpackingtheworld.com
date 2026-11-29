@@ -85,7 +85,7 @@ test("parses subject, issuer, SAN, signature and key details", () => {
   assert.equal(info.keyAlgorithm, "RSA");
   assert.equal(info.keySize, 2048);
   const result = unpack("x509", cert)!;
-  assert.ok(result.flags.some((f) => f.text === "Self-signed certificate"));
+  assert.ok(result.flags.some((f) => f.text === "Subject matches issuer (signature not verified)"));
   assert.ok(result.flags.some((f) => f.severity === "good"));
 });
 
@@ -120,7 +120,7 @@ test("reports EC curve and Ed25519 keys", () => {
 
 test("a CA-issued certificate is not self-signed", () => {
   const result = unpack("x509", caIssued().cert)!;
-  assert.ok(!result.flags.some((f) => /Self-signed/.test(f.text)));
+  assert.ok(!result.flags.some((f) => /Subject matches issuer/.test(f.text)));
   assert.notEqual(
     result.fields.find((f) => f.label === "subject")?.value,
     result.fields.find((f) => f.label === "issuer")?.value,

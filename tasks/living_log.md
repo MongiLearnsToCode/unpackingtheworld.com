@@ -394,3 +394,214 @@ install prompt or Pro feature is offered.
 
 **Prevention Note:** Keep installability and feature marketing separate so a product
 decision does not require removing the offline cache.
+
+## Correction — AppSumo purchase vs activation navigation (2026-11-23)
+
+Official docs and MCP confirm this is OAuth licensing, not code redemption.
+Historical task 3.8 and PRD Req 34 used “Redeem AppSumo code”; the implementation
+now uses Get Pro for purchase availability and License & activation for existing
+buyers. The deal remains in Testing, so public purchase CTAs are withheld until
+checkout availability is verified. See docs/appsumo-navigation.md for sources,
+implementation and launch configuration. Submission instructions were updated.
+
+### 2026-11-27 — Direct Pro purchase through Polar
+
+Owner approved a separate $59 USD one-time Pro purchase and chose Polar. Added
+independent checkout and customer-portal redirects, product-scoped license-key
+validation, signed `source: polar` entitlements, online revocation checks, and a
+key-entry/recovery flow for cleared browser storage and additional personal
+browsers. Decoding input never enters these requests. Existing AppSumo and review
+activation remain separate. Updated pricing, FAQ, privacy, refund terms and
+structured offers. A dedicated Polar organization is being created by the owner;
+product/benefit/link configuration and a server token are required before live
+checkout. No real payment or deployment was performed. Validation: 149 tests pass,
+Svelte/TypeScript report 0 errors and 0 warnings, production build succeeds, and
+prerendered offers show $0/$59/$49. Setup and refund revocation are in docs/polar.md.
+
+### 2026-11-27 — Dedicated Polar catalog configured
+
+Owner created the `unpackingtheworld` Polar organization. Created Pro Direct as a
+$59 USD one-time product, attached its visible UTW-prefixed license-key benefit
+(no expiry, activation cap or usage quota), and created its dedicated checkout
+link returning to the key activation screen. Verified price, benefit and redirect
+URLs through Polar. Added the non-secret organization/benefit/checkout/portal
+bindings to wrangler.jsonc and resource references to docs/polar.md. The Worker
+still requires the organization access token; no payment was made and no code
+was deployed in this step.
+
+### 2026-11-27 — Cloudflare MCP production bindings
+
+Used the Cloudflare MCP to install the four non-secret Polar runtime bindings on
+the live unpackingtheworld Worker. Read back settings and verified the existing
+six AppSumo/signing secrets, ASSETS and LICENSES bindings were preserved. Polar MCP
+confirms organization status remains created with no payout account; its exposed
+API has neither token provisioning nor onboarding submission operations. No app
+code or assets were deployed, no payment was made, and POLAR_ACCESS_TOKEN remains
+required. The catalog/benefit/checkout resources are already configured.
+
+### 2026-11-27 — Chrome DevTools Polar onboarding
+
+Used the signed-in Polar dashboard to create a production organization token
+limited to license_keys:write with no expiration, then installed it as the
+POLAR_ACCESS_TOKEN Worker secret using Cloudflare MCP. The token stayed out of
+source and chat output. A deliberately invalid key returned 404 from Polar's
+authenticated validation endpoint. Added Polar's domain-verification TXT record
+through Cloudflare MCP; the dashboard confirms unpackingtheworld.com is verified.
+Owner confirmed South Africa; created the payout account and reached Stripe's
+email step. Awaiting payout email/account type and the support-email verification
+code before remaining onboarding/review. No app deployment or real payment.
+
+Polar support-email verification uncovered a missing prerequisite: the domain
+has no MX records, Cloudflare Email Routing is disabled, and no destination
+addresses exist. Awaiting the owner-chosen receiving mailbox before enabling
+support forwarding and requesting a fresh Polar code. Stripe onboarding also
+awaits payout email and personal/business classification. The support code
+prompt expired; no verification code was entered.
+
+### 2026-11-27 — Support mail DNS prepared
+
+Owner supplied the payout email, confirmed a personal account, and chose the same
+mailbox for support forwarding. Created its Cloudflare destination address and
+sent verification. Enabled Email Routing and installed the service's MX/SPF/DKIM
+records; settings report enabled=true/status=ready. Creating the support rule is
+blocked by Cloudflare error 2054 (destination address is not verified). No rule
+was created. Chrome DevTools was removed mid-navigation; CUA exposes no browsers,
+and the newly available T3 browser is signed out of Polar. Stripe email/account
+type are not yet entered. No app deployment or payment was performed.
+
+### 2026-11-27 — Support forwarding enabled
+
+Confirmed the owner-chosen Cloudflare destination is verified. Created support
+forwarding rule 7d66bdffcd32491bb60e1b7ce453414c, then read it back and confirmed
+it is enabled with an exact support@unpackingtheworld.com match and the requested
+destination. DNS and routing configuration are complete; no message delivery test
+was performed. Polar support-email verification and Stripe onboarding remain
+pending a signed-in browser connection. No code or assets were deployed.
+
+### 2026-11-27 — Missing Polar email investigation
+
+Owner clarified the missing message is Polar's support-email verification. Public
+MX records resolve correctly through both 1.1.1.1 and 8.8.8.8; routing is ready,
+the exact support forwarding rule is enabled, and its destination is verified.
+Cloudflare routing analytics showed no incoming events during this check. With
+explicit owner authorization, sent one email from the connected Gmail account to
+support@unpackingtheworld.com, subject Support forwarding test. No bounce was
+found; forwarded delivery is not yet confirmed. Awaiting the receiving inbox
+result. The first Polar verification request predated working mail routing, so a
+fresh request is needed. Browser fallback remains signed out of Polar.
+
+Owner confirmed the authorized Support forwarding test arrived in the receiving
+Gmail Inbox, not Spam. Incoming support forwarding is now verified end to end.
+The earlier Polar verification request predates the working route and needs to
+be requested again. No further mail DNS or forwarding changes are needed.
+
+Owner confirmed Polar support-email verification is complete. A fresh Polar API
+check reports the organization is still created and a payout account exists.
+Mail setup is complete; remaining launch prerequisites are Stripe payout
+onboarding and Polar review. No app deployment or payment was performed.
+
+### 2026-11-27 — Polar approved and direct Pro deployed
+
+Owner reported account review submission. Polar API now reports active with a
+payout account present, enabling payments. Final checks: zero Svelte/TypeScript
+errors or warnings, all 149 tests pass, build succeeds, and no Polar token markers
+exist in app/Worker/public/build files. Deployed via pinned Wrangler --keep-vars;
+version 832fffc9-8b9d-461d-976f-e3bc6ddca5b6 serves 100% of traffic. Cloudflare MCP
+confirms POLAR_ACCESS_TOKEN is preserved. Live checks verify $59 direct pricing
+plus AppSumo, structured offers, checkout 302 and hosted page 200, portal redirect,
+invalid-key rejection 403, health, app and script asset. No real charge or
+purchase/recovery/refund lifecycle was performed.
+
+### 2026-11-28 — Correct stale travel-site identity signals
+
+Owner reported Explee still describes the former travel-gear publication. Live
+raw HTML already showed the decoder; Explee's stored source/cache was not
+accessible or independently verified. Clarified developer-software identity in
+homepage copy, search/social metadata, manifest, app fallback HTML, linked
+WebSite/SoftwareApplication data and llms.txt. Added visible domain-history copy
+and FAQ (also used in schema). Known retired blog routes now return 410 Gone
+with noindex rather than 301 to unrelated software; unknown routes remain 404.
+Fixed llms.txt legal links and documented the replacement Explee description in
+docs/site-positioning.md. Preserved existing workspace changes.
+
+Validation: check reports zero errors/warnings, all 149 tests pass, build and
+Wrangler dry run succeed, built HTML/schema assertions pass. Deployed with
+--keep-vars as version 0134f263-7303-428f-bd89-9795f3b06292. Live checks verify
+homepage/app/crawler files/sitemap/health 200, retired routes 410 with noindex
+and no redirect, unknown route 404, and current developer identity in HTML/schema.
+Explee's stored profile was not edited and its reclassification is unverified;
+a refresh/re-analysis or profile correction remains necessary on that service.
+
+### 2026-11-28 — Remove remaining retired-publication URL surfaces
+
+Owner requested removal of unused pages left by the former site. No old content
+files exist in this application/public build. Expanded 410 Gone/noindex coverage
+to old /about, /how-we-score, policy/contact pages, /posts, /guides, /reviews,
+/resources, legacy feeds and sitemap URLs, retaining existing blog/taxonomy/date
+retirement rules. Trailing-slash and percent-encoded variants are covered. Removed
+the recently added travel-history copy/FAQ from public product pages and llms.txt;
+current product descriptions remain. Added regression coverage that even an
+accidentally restored legacy asset cannot be served as a live article. Preserved
+current product/legal/licensing routes and unrelated workspace changes.
+
+Validation: zero typecheck errors/warnings; 150 tests pass; build, generated-page
+copy/sitemap checks and Wrangler dry run pass. Deployed with --keep-vars as
+68b75f8e-e0ce-4ee8-8de2-694776997406. Live checks confirm retired pages, article
+paths, policies and feeds return 410 with noindex and no redirect. Current
+homepage/app/llms/sitemap/health return 200; unknown URLs remain 404. Search-engine
+and Explee copies can persist until their indexes/profiles refresh.
+
+### 2026-11-28 — Deploy audit fixes for HTTPS and checkout indexing
+
+Owner authorized all recommended CSV-audit fixes and deployment. Added production
+HTTP-to-HTTPS 308 redirects preserving paths, queries and request methods; local
+HTTP remains usable. Worker now runs before all assets so asset URLs also redirect.
+Added X-Robots-Tag: noindex to Polar checkout redirect/unavailable responses.
+Updated routing docs and regression tests. Existing workspace changes preserved.
+
+Validation: zero check errors/warnings, 152 tests pass, production build and
+Wrangler dry run succeed. Deployed with --keep-vars as version
+62c7ddb2-d0d2-4689-b3c2-87cdbaa73819. Live HTTP checks confirm 308 for homepage,
+app/query, assets, theme, sitemap, robots, retired page and checkout; checkout
+HTTPS remains 302 to Polar with noindex. HTTPS homepage/app/assets/sitemap/health
+remain 200, retired about is 410, unknown URL is 404. T3 browser with JavaScript
+renders the interactive decoder and successfully decodes the Base64 sample;
+landing title/canonical/rendering checked too. Closed the temporary browser tab.
+The original audit export was not regenerated: its source service/settings were
+not available in this request. Rerun that audit with JavaScript rendering enabled.
+
+## 2026-11-29 — SEO/AEO/GEO first implementation
+
+Added shared public-route/content/metadata generation, 11 new prerendered pages
+(13 canonical documents total), real policies with compatible old fragments,
+format-specific app entry links, updated navigation/privacy/verification wording,
+linked entity and breadcrumb schema, generated sitemap/llms and SEO output checks.
+Removed remote badge images and tightened CSP image sources. Corrected app aliases
+and declared www canonical redirection. Cloudflare RUM was disabled and verified off.
+
+Validation: zero type/component diagnostics; 157 tests passed; build and Worker dry
+run passed; 39 local browser layout checks plus navigation/no-JS/synthetic privacy
+checks passed; three corrupted output cases were rejected by SEO checks.
+Production deployment was rejected by automatic approval review pending specific
+release authorization. No Worker/DNS publication occurred. See
+`docs/seo-implementation.md` and `docs/seo-monitoring.csv` for the remaining work.
+
+## 2026-11-29 — SEO production release and discovery follow-through
+
+Explicit user deployment authorization received. Final Worker version `f7fed3b2-d7ff-4734-877e-73be2a5c2c22` is live with 13 canonical documents, verified www/apex/workers.dev routing and RUM off. Google accepted 13 sitemap URLs, live app inspection and one indexing request; Bing accepted the expanded sitemap (Processing). Actual indexing is still monitored.
+
+Corrected schema type to WebApplication after validator feedback; representative Schema.org checks now have zero errors/warnings. Separated lightweight marketing format catalog from decoders, reducing initial homepage JS from approximately 255.40 KB to 74.49 KB. Final verification: zero type diagnostics, 157 tests, passing build and 39 production responsive browser checks. Local mobile Lighthouse performance: homepage 100, app 93; both 100 accessibility/best practices/SEO. PSI UI resolution errors and Google Rich Results tool login error are recorded, not represented as successful tests.
+
+Applied and read back user-approved exact Launch Llama alternatives/pricing edits. AppSumo/Product Hunt current; user confirmed Explee correction. No outreach sent. Updated audit, plan, release notes and monitoring CSV. Retained dirty preexisting work, created no commit. Later index observations, complete comparison exports, named human editorial review and evidence-led expansion remain documented.
+
+## 2026-11-29 — Remaining SEO plan tasks completed where actionable
+
+Complete exposed GSC three-month and 28-day query/page/country/device/day tables captured with all four metrics and UI-total assertions; CSVs and prior-28-day comparison saved. Native download timeout worked around using rendered DOM tables. Query withholding and page/property aggregation differences documented. Stored `/app` inspection now reports indexed/on Google; no duplicate indexing request.
+
+User explicitly approved company/security/privacy/JWT facts and named maintainer attribution. First-party review is visible on five pages. Technical review found oversized JWT NumericDate crashes, invalid timing-value omissions and an exact-expiry-boundary error; fixed with three regression cases. Clarified terms' decoded-output and local-history statements. Types/build passed; 160 tests passed. Deployed version `52ec457a-852d-475b-af82-af20322b83f3`. Production follow-up: 39 responsive checks, five reviewer attributions, malformed-input warning, cached offline decoding and 19 live HTTP/content checks passed.
+
+Google AI Mode baseline: eight distinct prompts plus repeat, nine answers; product recognition varies and factual errors are recorded. Other engine/account access limitations are explicit. Initial second-wave decision complete: defer new task pages without independent demand/support evidence. Added repeatable read-only monitoring/capture commands, review runbook and local importable 30/60/90-day calendar. Only future T25 observations remain open; no future outcomes, ranking gains or cross-engine shares invented. Existing dirty work preserved; no commit made.
+
+## 2026-11-29 — Requested current-build deployment
+
+Published current application and Worker configuration as version `d7713e8f-962a-46de-9bd8-dda778b8f670` at the user's request. Fresh checks: zero type/component diagnostics, 160 passing tests, successful build/SEO checks, 19/19 live route checks and 19/19 served HTML/JS/CSS SHA-256 matches against the built files. Existing dirty work preserved; no commit created. Deployment receipt: `seo-audit-evidence/production-deployment-2026-11-29.json`.

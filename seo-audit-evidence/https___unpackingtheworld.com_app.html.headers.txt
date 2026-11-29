@@ -1,0 +1,15 @@
+HTTP/2 301 
+date: Sun, 29 Nov 2026 13:00:03 GMT
+content-length: 0
+location: /
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: default-src 'self'; base-uri 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://devpages.io https://api.producthunt.com https://nicklaunches.com; connect-src 'self'; object-src 'none'; form-action 'self'; frame-ancestors 'none'
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FRgLKQudCYO7zAiEkmRErTCqdwRWkXbhxKw926VQIdW3yy6HBh0cuQKj0Atc1BkVOYj0%2FgWokuHRgj6qCmG4Pr%2Bq5yJ%2BoTMmMXJn6p9Ju3znLzIHdULvIB7ehnAjlCeyaNUu8P91TYM%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a621cb09edd8d89d-JNB
+alt-svc: h3=":443"; ma=86400
+

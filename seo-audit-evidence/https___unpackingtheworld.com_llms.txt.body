@@ -1,0 +1,42 @@
+# unpacking_the_world
+
+> unpacking_the_world (Unpacking the World) is a browser-based developer tool
+> for software developers, security engineers and DevOps teams worldwide. It
+> decodes JWTs, Base64, URLs and HTML entities; inspects PEM keys and X.509
+> certificates; explains cron expressions, timestamps and UUIDs; analyses HTTP
+> headers and User-Agents; and peeks inside zip, tar and tar.gz archives.
+> Pasted text and dropped files are processed locally on the user’s device.
+
+## Canonical pages
+
+- [unpacking_the_world](https://unpackingtheworld.com/): what the tool does, free
+  vs Pro, and the FAQ.
+- [Decoder](https://unpackingtheworld.com/app): the tool itself.
+- [Privacy](https://unpackingtheworld.com/app#privacy): no upload, no tracking, no
+  third-party requests; files are read in the tab and discarded.
+- [Terms](https://unpackingtheworld.com/app#terms) and
+  [refunds](https://unpackingtheworld.com/app#refunds).
+
+## What it does
+
+Free: JWT (header, claims and expiry; signatures are not verified), Base64, URL, HTML
+entities, Unix timestamps, UUIDs, PEM basics.
+
+Pro: X.509 certificate inspection, nested decoding chains, cron expression
+explanation, User-Agent parsing, HTTP header/cookie analysis, archive peeking,
+local history and offline use. Pro Direct costs $59 USD one-time through Polar,
+plus applicable tax, for one person across their own browsers and devices.
+Unlimited local use within safety limits; future improvements to these tools
+are included. Activate a Polar license key at /app#redeem. Recover the key from
+https://unpackingtheworld.com/api/polar/portal using the purchase email after
+clearing browser data.
+AppSumo Pro Lifetime is also offered at $49 one-time; check AppSumo for current
+pricing and availability. AppSumo activation remains separate. Entitlements are
+verified offline from a signed token and re-checked online daily, with a
+seven-day offline grace period. No decoding input is sent for licensing.
+
+## Limits worth knowing
+
+- Archives are capped at 200 MB compressed, 64 MB per entry and 512 MB expanded.
+- Inputs over 2 MB are not auto-detected, to keep the tab responsive.
+- Decoding is local, so there is no server-side API to call.

@@ -6,8 +6,8 @@
   import InputPane from "./lib/components/InputPane.svelte";
   import ResultPane from "./lib/components/ResultPane.svelte";
   import CommandPalette, { type Cmd } from "./lib/components/CommandPalette.svelte";
-  import LandingPage from "./lib/components/LandingPage.svelte";
   import LegalPage from "./lib/components/LegalPage.svelte";
+  import ProBadge from "./lib/components/ProBadge.svelte";
   import ProNotice from "./lib/components/ProNotice.svelte";
   import RedeemPage from "./lib/components/RedeemPage.svelte";
   import ResizableSplit from "./lib/components/ResizableSplit.svelte";
@@ -15,7 +15,7 @@
   import { addHistory, clearHistory, configureHistory, getHistory, setHistoryEnabled } from "./lib/history.ts";
   import { noMatchMessage } from "./lib/messages.ts";
   import { buildCommands, type Command } from "./lib/commands.ts";
-  import { isLandingRoute } from "./lib/route.ts";
+  import { entryFormat } from "./lib/public-routes.ts";
   import { detect, unpack, unpackers } from "./lib/unpackers/index.ts";
   import { decodeShare, shareUrl } from "./lib/share.ts";
 
@@ -25,20 +25,20 @@
   const SOFT_INPUT_LIMIT = 2 * 1024 * 1024;
   const DEBOUNCE_MS = 150;
 
-  const landingMode = isBrowser && isLandingRoute(location.pathname, location.hash);
 
   function fromHash(): string {
     return isBrowser ? decodeShare(location.hash) : "";
   }
 
   let input = $state(fromHash());
-  let override = $state<string | null>(null);
+  let override = $state<string | null>(isBrowser ? entryFormat(location.hash) : null);
   let narrow = $state(isBrowser ? window.matchMedia("(max-width: 800px)").matches : false);
   let theme = $state<"dark" | "light">(isBrowser && document.documentElement.dataset.theme === "light" ? "light" : "dark");
   let toast = $state("");
   let paletteOpen = $state(false);
   let chainDepth = $state(0);
   let route = $state(isBrowser ? location.hash : "");
+  let reviewVisit = $state(0);
   let archiveEntries = $state<ArchiveEntry[] | null>(null);
   let archiveName = $state("");
   let selectedEntry = $state<ArchiveEntry | null>(null);
@@ -58,7 +58,12 @@
     historyItems = getHistory();
     void loadEntitlements().then(() => void checkStatusOnline());
     const daily = setInterval(() => void checkStatusOnline(), 24 * 60 * 60 * 1000);
-    const onHash = () => (route = location.hash);
+    const onHash = () => {
+      route = location.hash;
+      const selected = entryFormat(route);
+      if (selected) override = selected;
+      if (route.startsWith("#review=")) reviewVisit += 1;
+    };
     window.addEventListener("hashchange", onHash);
     return () => {
       clearInterval(daily);
@@ -245,21 +250,25 @@
   }
 </script>
 
-{#if landingMode}
-  <LandingPage />
-{:else}
-<div class="app" id="top">
+<div class="app" class:document-page={route === "#pro" || route === "#redeem" || route.startsWith("#review=") || ["#privacy", "#terms", "#refunds", "#faq"].includes(route)} id="top">
   <header class="topbar">
     <a class="brand" href="/"><span class="logo" aria-hidden="true">📦</span> unpacking_the_world</a>
-    <span class="privacy" title="Everything is decoded locally in this tab">Runs entirely in your browser. Nothing is uploaded.</span>
+    <span class="privacy" title="Everything is decoded locally in this tab">Decoding stays in your browser. Text and files aren’t uploaded.</span>
     <div class="spacer-flex"></div>
+    {#if $entitlementState.tier === "pro"}
+      <ProBadge />
+    {:else}
+      <a class="link" href="/app#redeem">License & activation</a>
+    {/if}
     <CommandPalette {commands} bind:open={paletteOpen} />
     <button class="icon-btn" onclick={toggleTheme} aria-label="Toggle theme">{theme === "dark" ? "☀" : "☾"}</button>
   </header>
 
   <main class="main">
-    {#if route === "#redeem"}
-      <RedeemPage />
+    {#if route === "#redeem" || route === "#pro" || route.startsWith("#review=")}
+      {#key route.startsWith("#review=") ? `review-${reviewVisit}` : "license"}
+        <RedeemPage purchase={route === "#pro"} />
+      {/key}
     {:else if ["#privacy", "#terms", "#refunds", "#faq"].includes(route)}
       <LegalPage kind={route.slice(1)} />
     {:else}
@@ -329,13 +338,12 @@
   </main>
 
   <footer class="footer">
-    <span>Runs entirely in your browser. Nothing is uploaded.</span>
+    <span>Decoding stays in your browser. Text and files aren’t uploaded.</span>
     <span class="muted">
       Share links contain your input.
-      <a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#refunds">Refunds</a> · <a href="#faq">FAQ</a>
+      <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/refunds">Refunds</a> · <a href="/#questions">FAQ</a>
     </span>
   </footer>
 
   {#if toast}<div class="toast" role="status">{toast}</div>{/if}
 </div>
-{/if}

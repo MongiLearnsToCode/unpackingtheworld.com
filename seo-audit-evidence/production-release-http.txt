@@ -1,0 +1,11 @@
+29 November 2026 production release checks (HEAD):
+/ -> 200
+/app.html?source=release -> 301 /app?source=release
+https://www.unpackingtheworld.com/tools/jwt-decoder?source=release -> 308 https://unpackingtheworld.com/tools/jwt-decoder?source=release
+https://unpackingtheworld.sandiledlmn.workers.dev/tools?source=release -> 308 https://unpackingtheworld.com/tools?source=release
+/guides/old -> 410
+/not-a-real-page -> 404
+/sitemap.xml -> 200 application/xml
+All TLS requests succeeded with normal certificate validation. CSP image sources are self and data only.
+Worker version f7fed3b2-d7ff-4734-877e-73be2a5c2c22.
+Browser release results are in implementation-production.json.

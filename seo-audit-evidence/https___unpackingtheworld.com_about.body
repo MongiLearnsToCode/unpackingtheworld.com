@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="/theme.js"></script>
+    <title>Page not found — unpacking_the_world</title>
+    <meta name="description" content="That page isn’t here. Open the unpacking_the_world decoder or read what the tool does." />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#0a0a0b" />
+    
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="unpacking_the_world" />
+    <meta property="og:title" content="Page not found — unpacking_the_world" />
+    <meta property="og:description" content="That page isn’t here. Open the unpacking_the_world decoder or read what the tool does." />
+    
+    <meta property="og:image" content="https://unpackingtheworld.com/og-image.png?v=bd7d9f52d7ce" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="unpacking_the_world — Decode anything. Upload nothing." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Page not found — unpacking_the_world" />
+    <meta name="twitter:description" content="That page isn’t here. Open the unpacking_the_world decoder or read what the tool does." />
+    <meta name="twitter:image" content="https://unpackingtheworld.com/og-image.png?v=bd7d9f52d7ce" />
+
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    
+    <script type="module" crossorigin src="/assets/index-B087Pd66.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Csj4Wmml.css">
+  </head>
+  <body>
+    <div id="app"><article class="legal">
+  <h1>That page isn’t here</h1>
+  <p>The URL may be from an older version of the site, or mistyped. Everything the tool does now lives in two places.</p>
+  <p><a class="link" href="/">unpacking_the_world — what it is</a> · <a class="link" href="/app">Open the decoder</a></p>
+</article></div>
+  </body>
+</html>

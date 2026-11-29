@@ -1,0 +1,157 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button "Main menu" [ref=e7] [cursor=pointer]
+          - link "Google Search Console" [ref=e12] [cursor=pointer]:
+            - /url: ./search-console?resource_id=sc-domain%3Aunpackingtheworld.com
+        - generic [ref=e14]:
+          - search [ref=e16]:
+            - generic [ref=e22]:
+              - textbox [disabled] [aria-hidden] [ref=e23]: Inspect any URL in 'unpackingtheworld.com'
+              - combobox "Inspect any URL in unpackingtheworld.com" [ref=e24]
+            - button "Search" [ref=e25] [cursor=pointer]
+          - generic [ref=e29]:
+            - generic [ref=e31]:
+              - generic [ref=e33]:
+                - button "Help" [ref=e34] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=e36]: help_outline
+                - tooltip [aria-hidden] [ref=e38]: Help
+              - generic [ref=e40]:
+                - button "User settings" [ref=e41] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=e43]: manage_accounts
+                - tooltip [aria-hidden] [ref=e45]: User settings
+            - generic [ref=e49]:
+              - button "Messages" [ref=e50] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e52]: notifications
+              - tooltip [aria-hidden] [ref=e54]: Messages
+        - generic [ref=e56]:
+          - button "Google apps" [ref=e60] [cursor=pointer]
+          - 'button "Google Account: Sandile Mongi Dlamini ([account email redacted])" [ref=e66] [cursor=pointer]'
+    - dialog "navigational drawer" [ref=e72]:
+      - navigation "Primary" [ref=e75]:
+        - button "Search property" [ref=e79] [cursor=pointer]:
+          - img "favicon" [ref=e81]
+          - combobox "unpackingtheworld.com" [ref=e89]
+          - generic [aria-hidden] [ref=e90]: 
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - link "Overview" [ref=e95] [cursor=pointer]:
+                - /url: ./search-console?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=e97]: home
+              - link "Insights" [ref=e102] [cursor=pointer]:
+                - /url: ./search-console/performance/insights?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=e104]: lightbulb_2
+              - generic [ref=e112]:
+                - link "Performance" [ref=e115] [cursor=pointer]:
+                  - /url: ./search-console/performance/search-analytics?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=e117]: trending_up
+                - button "Performance report section" [ref=e121] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=e123]: keyboard_arrow_down
+              - button "URL inspection" [ref=e125] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e127]: search
+            - generic [ref=e133]:
+              - generic [ref=e135]:
+                - generic [ref=e136]: Indexing
+                - button "Indexing report section" [expanded] [ref=e140] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=e142]: keyboard_arrow_up
+              - generic [ref=e146]:
+                - link "Pages" [ref=e148] [cursor=pointer]:
+                  - /url: ./search-console/index?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=e150]: file_copy
+                - link "Sitemaps" [ref=e155] [cursor=pointer]:
+                  - /url: ./search-console/sitemaps?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=e157]: account_tree
+                - link "Removals" [ref=e162] [cursor=pointer]:
+                  - /url: ./search-console/removals?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=e164]: visibility_off
+            - generic [ref=e170]:
+              - generic [ref=e172]:
+                - generic [ref=e173]: Experience
+                - button "Experience report section" [expanded] [ref=e177] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=e179]: keyboard_arrow_up
+              - generic [ref=e183]:
+                - link "Core web vitals" [ref=e185] [cursor=pointer]:
+                  - /url: ./search-console/core-web-vitals?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=e187]: speed
+                - link "HTTPS" [ref=e192] [cursor=pointer]:
+                  - /url: ./search-console/https?resource_id=sc-domain%3Aunpackingtheworld.com
+                  - generic [aria-hidden] [ref=e194]: lock
+            - generic [ref=e200]:
+              - generic [ref=e202]:
+                - generic [ref=e203]: Enhancements
+                - button "Enhancements report section" [expanded] [ref=e207] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=e209]: keyboard_arrow_up
+              - link "Breadcrumbs" [ref=e215] [cursor=pointer]:
+                - /url: ./search-console/r/breadcrumbs?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=e217]: layers
+            - generic [ref=e225]:
+              - generic [ref=e226]: Security & Manual Actions
+              - button "Security & Manual Actions report section" [ref=e230] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e232]: keyboard_arrow_down
+            - generic [ref=e233]:
+              - link "Links report" [ref=e235] [cursor=pointer]:
+                - /url: ./search-console/links?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=e237]: link_2
+                - generic [ref=e238]: Links
+              - link "Achievements" [ref=e242] [cursor=pointer]:
+                - /url: ./search-console/achievements?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=e244]: trophy
+              - link "Settings" [ref=e249] [cursor=pointer]:
+                - /url: ./search-console/settings?resource_id=sc-domain%3Aunpackingtheworld.com
+                - generic [aria-hidden] [ref=e251]: settings
+          - generic [ref=e255]:
+            - generic [ref=e257]:
+              - button "Submit feedback" [ref=e259] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e261]: feedback
+              - button "About Search Console" [ref=e266] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e268]: info
+            - generic [ref=e274]:
+              - link "Privacy" [ref=e275] [cursor=pointer]:
+                - /url: https://myaccount.google.com/privacypolicy?hl=en-GB
+              - link "Terms" [ref=e276] [cursor=pointer]:
+                - /url: https://myaccount.google.com/termsofservice?hl=en-GB
+    - generic [ref=e631]:
+      - generic [ref=e632]: https://unpackingtheworld.com/app
+      - generic [ref=e645]:
+        - generic [ref=e647]:
+          - navigation "Breadcrumbs" [ref=e649]:
+            - heading "URL Inspection" [level=1] [ref=e652]
+          - generic [ref=e656]:
+            - link "Google index" [ref=e657] [cursor=pointer]:
+              - /url: ./search-console/inspect?resource_id=sc-domain%3Aunpackingtheworld.com&id=xefP7SX5Mm83RV4b8s9R4w&alt_id=pGcYmAr6t1XfNHMG4SEtxQ
+            - button "Live test" [disabled] [ref=e661]
+        - main [ref=e666]:
+          - generic [ref=e667]:
+            - generic [ref=e668]:
+              - generic [ref=e669]: "Tested on: 29 Nov 2026, 18:47"
+              - button "Retest URL" [ref=e671] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e674]: 
+            - generic [ref=e676]:
+              - generic [ref=e677]:
+                - generic [aria-hidden] [ref=e678]: check_circle
+                - generic [ref=e679]:
+                  - generic [ref=e680]: URL is available to Google
+                  - generic [ref=e681]:
+                    - text: If it gets indexed and selected as canonical, it could appear in Google Search results with all relevant enhancements.
+                    - link "Learn more" [ref=e683] [cursor=pointer]:
+                      - /url: https://support.google.com/webmasters/answer/9012289#url_can_be_on_google
+              - generic [ref=e685]:
+                - button "View tested page" [ref=e689] [cursor=pointer]
+                - generic [ref=e695]:
+                  - generic [ref=e696]: Page changed?
+                  - button "Request indexingRequest again" [ref=e699] [cursor=pointer]:
+                    - generic [ref=e701]: Request indexing
+            - button "Page availability Page can be indexed" [ref=e711] [cursor=pointer]:
+              - generic [ref=e712]:
+                - generic [ref=e714]:
+                  - generic [aria-hidden] [ref=e716]: check_circle
+                  - generic [ref=e717]:
+                    - generic [ref=e718]: Page availability
+                    - generic [ref=e719]: Page can be indexed
+                - generic [aria-hidden] [ref=e722]: 
+            - generic [ref=e723]: Enhancements and experience
+            - generic [ref=e724]: URL has no enhancements
+  - generic [ref=e629]: URL Inspection

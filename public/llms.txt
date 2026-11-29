@@ -1,32 +1,32 @@
 # unpacking_the_world
 
-> A paste-first decoder that runs entirely in the browser. JWTs, PEM keys,
-> X.509 certificates, cron expressions, HTTP header/cookie blocks, timestamps,
-> UUIDs, HTML entities, URLs, Base64 and archives (zip, tar, tar.gz) are decoded
-> locally. Nothing is uploaded, there is no analytics and there is no sign-up.
+> Browser-local developer tools maintained by Sandile Mongi Dlamini. Pasted text and dropped files are processed in the tab, not uploaded for decoding.
 
-## Canonical pages
+## Public pages
 
-- [unpacking_the_world](https://unpackingtheworld.com/): what the tool does, free
-  vs Pro, and the FAQ.
-- [Decoder](https://unpackingtheworld.com/app): the tool itself.
-- [Privacy](https://unpackingtheworld.com/#privacy): no upload, no tracking, no
-  third-party requests; files are read in the tab and discarded.
-- [Terms](https://unpackingtheworld.com/#terms) and
-  [refunds](https://unpackingtheworld.com/#refunds).
+- [Product](https://unpackingtheworld.com/): overview, pricing and product FAQ.
+- [Decoder workspace](https://unpackingtheworld.com/app): interactive tools; JavaScript required.
+- [Developer tools that keep input local](https://unpackingtheworld.com/tools): Find browser-local JWT and Base64 decoders, a Unix timestamp converter and a Pro certificate viewer. Read supported inputs, examples and limitations.
+- [JWT decoder](https://unpackingtheworld.com/tools/jwt-decoder): Decode a JWT header and payload locally in your browser. Inspect claims and expiry without uploading the token. Signatures are not verified.
+- [Base64 decoder](https://unpackingtheworld.com/tools/base64-decoder): Decode standard Base64 and Base64url locally. Inspect UTF-8 text, JSON or a binary hex preview without uploading your encoded data.
+- [Unix timestamp converter](https://unpackingtheworld.com/tools/unix-timestamp-converter): Interpret Unix timestamps and ISO 8601 dates locally. Compare seconds, milliseconds and other unit guesses, with UTC and browser-local output.
+- [X.509 certificate viewer](https://unpackingtheworld.com/tools/certificate-viewer): Inspect PEM X.509 certificate subjects, issuers, SANs and validity dates locally with Pro. Certificate signatures and trust chains are not verified.
+- [Decoding a JWT does not verify it](https://unpackingtheworld.com/learn/jwt-decoding-vs-verification): Understand JWT decoding, signature verification and claim validation with a synthetic example and links to the JWT and JWS specifications.
+- [How local decoding works](https://unpackingtheworld.com/security): Understand local decoding, licensing requests, opt-in history, share links and verification limits. Check request behavior using a synthetic sample.
+- [About unpacking_the_world](https://unpackingtheworld.com/company): unpacking_the_world is maintained by Sandile Mongi Dlamini in Johannesburg. Browser-local developer tools, clear limits and direct support.
+- [Privacy](https://unpackingtheworld.com/privacy): How unpacking_the_world handles local decoding, browser storage, hosting and Pro licensing information.
+- [Terms](https://unpackingtheworld.com/terms): Terms for using unpacking_the_world and Pro: local inspection, verification limits, license scope and availability.
+- [Refunds](https://unpackingtheworld.com/refunds): Refund information for Polar direct purchases and AppSumo purchases, including the effect on Pro access.
 
-## What it does
+## Features and prices
 
-Free: JWT (header, claims, expiry and signature check), Base64, URL, HTML
-entities, Unix timestamps, UUIDs, PEM basics.
+Free: JWT decoding (no signature verification), Base64/Base64url, URL, HTML entities, timestamps, UUIDs and PEM basics.
+Pro: X.509 parsing (no signature or chain verification), nested decoding, cron, User-Agent, header/cookie inspection, archives and opt-in local history.
+Pro Direct: $59 USD once plus applicable tax, one person across their own browsers and devices. Activate with a Polar license key at https://unpackingtheworld.com/app#redeem. AppSumo is a separate purchase channel with a $49 USD base price; check its listing for current promotions and availability.
 
-Pro: X.509 certificate inspection, nested decoding chains, cron expression
-explanation, User-Agent parsing, HTTP header/cookie analysis, archive peeking,
-local history and offline use. Pro is a one-time AppSumo licence stored in the
-browser; entitlements are verified offline from a signed token.
+## Privacy and limits
 
-## Limits worth knowing
-
-- Archives are capped at 200 MB compressed, 64 MB per entry and 512 MB expanded.
-- Inputs over 2 MB are not auto-detected, to keep the tab responsive.
-- Decoding is local, so there is no server-side API to call.
+Page/asset hosting and license checks make network requests. Payment providers handle checkout. No decoding input is sent for licensing. The app uses no analytics SDK. History is off by default. Share links contain input in their fragment; anyone with the link can read it.
+Archive support: ZIP, TAR and TAR.GZ; no RAR, 7z, xz or zstd. Limits: 200 MB compressed, 64 MB per entry, 512 MB expanded total, 10,000 entries and 64 kB text preview. Text decoding pauses above 2 MB.
+Offline use requires the app to have been loaded and cached first. Pro has a seven-day offline grace period after its last successful check.
+There is no hosted decoding API. Crawling/search permissions are distinct from model-training permissions; see robots.txt.

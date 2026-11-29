@@ -11,5 +11,5 @@
     <p class="big">{name} <span class="pro-pill">Pro</span></p>
     <p class="muted">{description}</p>
   </div>
-  <a class="btn" href="#redeem">Unlock Pro</a>
+  <a class="btn" href="#pro">Unlock Pro</a>
 </div>
