@@ -1,6 +1,13 @@
 import type { KVNamespace } from "@cloudflare/workers-types";
 
 export interface Env {
+  POLAR_LICENCE_EMAIL_WEBHOOK_SECRET?: string;
+  POLAR_LICENCE_EMAIL_ACCESS_TOKEN?: string;
+  POLAR_PRO_DIRECT_PRODUCT_ID?: string;
+  RESEND_PRO_LICENCE_API_KEY?: string;
+  PRO_LICENCE_EMAIL_FROM?: string;
+  PRO_LICENCE_EMAIL_START_AT?: string;
+  PRO_LICENCE_EMAIL_TEST_BUYER?: string;
   POLAR_ACCESS_TOKEN?: string;
   POLAR_ORGANIZATION_ID?: string;
   POLAR_BENEFIT_ID?: string;

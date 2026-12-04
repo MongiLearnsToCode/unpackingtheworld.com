@@ -1,4 +1,5 @@
 import { handleReviewAccess, handleExchange, handleOAuth, handleOAuthStart, handleStatus, handleWebhook } from "./appsumo.ts";
+import { handlePolarLicenceEmail } from "./polar-licence-email.ts";
 import type { Env } from "./types.ts";
 import { SITE, isPublicPath, publicAsset } from "../src/lib/public-routes.ts";
 import { handlePolarActivate, handlePolarCheckout, handlePolarPortal } from "./polar.ts";
@@ -89,6 +90,7 @@ export default {
     }
 
     if (url.pathname === "/api/health") return withSecurityHeaders(json({ ok: true }));
+    if (url.pathname === "/api/polar/fulfillment") return withSecurityHeaders(await handlePolarLicenceEmail(request, env));
     if (url.pathname === "/api/polar/checkout") return withSecurityHeaders(handlePolarCheckout(request, env));
     if (url.pathname === "/api/polar/portal") return withSecurityHeaders(handlePolarPortal(request, env));
     if (url.pathname === "/api/polar/activate") return withSecurityHeaders(await handlePolarActivate(request, env));
