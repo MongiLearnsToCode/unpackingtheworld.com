@@ -6,6 +6,7 @@
   "upload_source_maps": true,
   "workers_dev": true,
   "vars": {
+    "POLAR_PRO_DIRECT_PRODUCT_ID": "36b9884f-4d8d-40ae-882b-b2ff318e7828",
     "POLAR_ORGANIZATION_ID": "9dc09367-f11e-4532-9e15-eccdb721d1f7",
     "POLAR_BENEFIT_ID": "a3ac6fcc-0a1f-4ced-be09-0d8b838d2875",
     "POLAR_CHECKOUT_URL": "https://buy.polar.sh/polar_cl_SELi2o9o6mP3Qyy3kn8K0LVMcOCuoR7B1ZrsY0iYsqH",
